@@ -36,7 +36,7 @@ description: 複数の本・ページを、1 タスク 1 セッションで自�
 ## 2. 回す
 
 1. `node tools/relay.js relays/<名前>.md --status` で、本ごとの進み具合と次のタスクを確かめる。
-2. `node tools/relay.js relays/<名前>.md --once` を Bash の `run_in_background: true` で起動し、ターンを終える。1 ページでおよそ 20〜60 分かかる。待つあいだ、出力ファイルを読んだり、ポーリングしたりしない。終わると通知が来る。
+2. `node tools/relay.js relays/<名前>.md --once --rest 1` を Bash の `run_in_background: true` で起動し、ターンを終える。`--rest 1` は、タスクの後にそのタスクと同じ時間だけ休み、5 時間の利用枠が警告の線を越えていれば枠が戻るまで待つ（全速で回すと 5 時間の上限で止まる）。1 ページでおよそ 20〜60 分かかる。待つあいだ、出力ファイルを読んだり、ポーリングしたりしない。終わると通知が来る。
 3. 通知が来たら確かめる。
    - 出力の末尾の数行と終了コード。
    - `--status` と `git log --oneline -5`。ページのタスクなら、`<本> <節>` と `Improve <本> <節>` の二つのコミットと `research/reviews/<節>.md` があるか。完了処理なら `node tools/check-book.js <本>`。

@@ -8,7 +8,7 @@ const USAGE = `
 Run a translation relay: one fresh Claude Code session per task, until the ledger is done.
 The orchestrating session runs this (usually with --once, in the background) and reports to the user.
 
-usage: node tools/relay.js <relays/name.md> [--status | --dry-run | --once] [--max N] [--model M]
+usage: node tools/relay.js <relays/name.md> [--status | --dry-run | --once] [--max N] [--rest R] [--model M]
 
 The ledger lists books as \`## <book>\` headings, in order; the text under a heading is passed to
 the session as notes. For the first book that is not finished, the next task is:
@@ -23,6 +23,8 @@ limit waits until the limit resets and does not count. Logs go to cache/relay-lo
 --dry-run  print the next task and the prompt it would get, and exit
 --once     run one task (with its retries) and exit
 --max N    stop after N tasks                --model M  pass --model to claude
+--rest R   after each task, wait R times as long as the task took (1 = half speed), and when the
+           5-hour usage passed its warning threshold, wait until it resets
 Exit code: 0 done or stopped normally, 1 a task failed 3 times or the work tree is left dirty.
 `
 
@@ -166,6 +168,7 @@ async function main () {
   const args = process.argv.slice(2)
   const model = takeOpt(args, '--model')
   const max = takeOpt(args, '--max')
+  const rest = parseFloat(takeOpt(args, '--rest') || '0')
   const dry = takeFlag(args, '--dry-run')
   const once = takeFlag(args, '--once')
   const stat = takeFlag(args, '--status')
@@ -217,7 +220,9 @@ async function main () {
       if (once && lastKey !== null) return 0
       failures = 0
     }
+    const started = Date.now()
     const { text, limit } = await run(t, model)
+    const took = Date.now() - started
     done++
     lastKey = t.key
     const still = nextTask(books)
@@ -234,6 +239,12 @@ async function main () {
       await sleep(ms)
       lastKey = null
       continue
+    }
+    if (rest > 0 && (!still || still.key !== t.key)) {
+      let ms = took * rest
+      if (limit && String(limit.status) === 'allowed_warning' && limit.resetsAt) ms = Math.max(ms, limit.resetsAt * 1000 - Date.now() + 120000)
+      console.log(`resting until ${new Date(Date.now() + ms).toLocaleString('sv-SE').slice(5, 16)}`)
+      await sleep(ms)
     }
     if (once && (!still || still.key !== t.key)) return 0
   }
