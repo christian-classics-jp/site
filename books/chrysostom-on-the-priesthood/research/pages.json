@@ -177,14 +177,14 @@
     {
       "id": "25-book-6-9-11",
       "spec": "6.9-6.11",
-      "english": "cache/ccel.org/npnf109.txt:5575-5662; cache/ccel.org/npnf109.txt:5991-6005",
+      "english": "cache/ccel.org/npnf109.txt:5575-5670; cache/ccel.org/npnf109.txt:5991-6005",
       "print": "cache/archive.org/patrologiae_cursus_completus_gr_vol_048/patrologiae_cursus_completus_gr_vol_048_djvu.txt:22343-22779",
       "images": "patrologiae_cursus_completus_gr_vol_048:0163-0168"
     },
     {
       "id": "26-book-6-12",
       "spec": "6.12",
-      "english": "cache/ccel.org/npnf109.txt:5662-5843",
+      "english": "cache/ccel.org/npnf109.txt:5670-5843",
       "print": "cache/archive.org/patrologiae_cursus_completus_gr_vol_048/patrologiae_cursus_completus_gr_vol_048_djvu.txt:22782-23035",
       "images": "patrologiae_cursus_completus_gr_vol_048:0167-0169"
     },
