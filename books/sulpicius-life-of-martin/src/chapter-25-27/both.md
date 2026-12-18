@@ -1,7 +1,7 @@
 # 25〜27 章　マルティヌスを訪ねて、その人柄
 
 25.1 Nam cum olim audita fide eius, uita adque uirtute desiderio illius aestuaremus, gratam nobis ad eum uidendum suscepimus peregrinationem: simul quia iam ardebat animus uitam illius scribere, partim ab ipso, in quantum ille interrogari potuit, sciscitati sumus, partim ab his, qui interfuerant uel sciebant, cognouimus.
-25:1 というのも、わたしは以前から、彼の信仰と生涯と徳のことを聞いて、彼を慕う思いに燃えていたからです。そこで、彼に会うために、わたしにとって喜ばしい旅に出ました。それは同時に、彼の生涯を書きたいと、もう心が燃えていたからでもあります。一部は、彼に尋ねることのできたかぎりで、彼自身から聞き出しました。一部は、その場に居合わせた人々や、知っている人々から知りました。
+25:1 というのも、わたしは以前から、彼の信仰と生涯と徳のことを聞いて、彼を慕う思いに燃えていたからです。そこで、彼に会うために、わたしにとって喜ばしい旅に出ました。同時に、彼の生涯を書きたいと、もう心が燃えていたので、一部は、彼に尋ねることのできたかぎりで、彼自身から聞き出しました。一部は、その場に居合わせた人々や、事情を知っている人々から知りました。
 // 初めの「というのも」（nam）は、24:8 の、マルティヌス自身の口から聞いたという話を受ける。「徳」（uirtute）を複数で読む写本もあり、それなら「力あるわざ」とも取れる。
 25.2 quo quidem tempore credi non potest, qua me humilitate, qua benignitate susceperit, congratulatus plurimum et gauisus in Domino, quod tanti esset habitus a nobis, quem peregrinatione suscepta expeteremus.
 25:2 そのとき彼が、どれほどのへりくだりと、どれほどの親切でわたしを迎えてくれたかは、信じられないほどです。わたしが旅に出てまで会いに行くほど、自分が重んじられていることに、彼はたいそう喜びを述べ、主にあって喜びました。
@@ -9,16 +9,16 @@
 25:3 あわれなわたしです。打ち明ける勇気も、ほとんどありません。彼はもったいなくも、わたしを自分の聖なる食卓に加えてくれました。そのとき、彼は自分でわたしの手に水を差し出しました。そして夕方には、自分でわたしの足を洗ってくれました。わたしには、あらがったり逆らったりするだけの気丈さはありませんでした。彼の権威にすっかり圧倒されて、もし従わなければ、それは許されないことだと思ったほどです。
 // 足を洗うことは、ヨハネ一三章のイエスと弟子たちの話を思わせる。「気丈さ」は constantia で、20:1 では「揺るがない心」と訳した語。
 25.4 sermo autem illius non alius apud nos fuit, quam mundi inlecebras et saeculi onera relinquenda, ut Dominum Iesum liberi expeditique sequeremur: praestantissimumque nobis praesentium temporum inlustris uiri Paulini, cuius supra fecimus mentionem, exemplum ingerebat, qui summis opibus abiectis Christum secutus solus paene his temporibus euangelica praecepta conplesset: illum nobis sequendum, illum clamabat imitandum:
-25:4 彼がわたしに語ったのは、ほかでもなく、世の誘惑とこの世の重荷は捨てなければならない、ということでした。自由で身軽な者として、主イエスに従うためです。そして彼は、今の時代の名高い人パウリヌスの、このうえなくすぐれた手本を、しきりにわたしに示しました。この人のことは、前に述べました。莫大な富を捨ててキリストに従い、この時代にほとんどただ一人、福音書の戒めを果たした人だ、というのです。マルティヌスは声を上げて言いました。「あなたが従うべきなのは、この人だ。見ならうべきなのは、この人だ。
+25:4 彼がわたしに語ったのは、ほかでもなく、世の誘惑とこの世の重荷は捨てなければならない、ということでした。自由で身軽な者として、主イエスに従うためです。そして彼は、名高い人パウリヌスの、今の時代で最もすぐれた手本を、しきりにわたしに示しました。この人のことは、前に述べました。莫大な富を捨ててキリストに従い、この時代にほとんどただ一人、福音書の戒めを果たした人だ、というのです。マルティヌスは声を上げて言いました。「あなたが従うべきなのは、この人だ。見ならうべきなのは、この人だ。
 // パウリヌスは 19:3 に出た。終わりの言葉は原文では 25:5 の終わりまで間接話法で、「あなた」は「わたしたち」（nobis）。書き手一人のことと取った。
 25.5 beatumque esse praesens saeculum tantae fidei uirtutisque documento, cum secundum sententiam Domini diues et possidens multa uendendo omnia et dando pauperibus, quod erat factu inpossibile, possibile fecisset exemplo.
-25:5 今の世は、これほどの信仰と徳の証しを得て、幸いだ。この人は富んでいて、多くのものを持っていたが、主のみことばのとおり、すべてを売り払い、貧しい人々に施した。そして、行うことのできなかったことを、自分の手本によって、できることにしたのだから」
+25:5 今の時代は、これほどの信仰と徳の証しを得て、幸いだ。この人は富んでいて、多くのものを持っていたが、主のみことばのとおり、すべてを売り払い、貧しい人々に施した。そして、行うことのできないことを、自分の手本によって、できることにしたのだから」
 // 福音書の金持ちの話（マタイ一九・二一〜二六、マルコ一〇・二一〜二七、ルカ一八・二二〜二七）の言葉を織り込む。底本は箇所を示さない。
 25.6 iam uero in uerbis et confabulatione eius quanta grauitas, quanta dignitas erat! quam acer, quam efficax erat, quam in absoluendis scripturarum quaestionibus promptus et facilis!
 25:6 さらに、彼の言葉と語らいには、どれほどの重みがあり、どれほどの気品があったことでしょう。彼はなんと鋭く、なんと力強かったことでしょう。聖書についての問いを解くとき、なんと素早く、なんとたやすく答えたことでしょう。
 // 「鋭く」（acer）を「生き生きと」（alacer）と読む写本もある。
 25.7 et quia multos ad hanc partem incredulos scio, quippe quos uiderim me ipso etiam referente non credere, Iesum testor spemque communem me ex nullius umquam ore tantum scientiae, tantum [ingenii] boni et tam puri sermonis audisse.
-25:7 この点について信じない人が多いことを、わたしは知っています。わたし自身が話しても、信じない人々を見たからです。ですから、イエスと、わたしたちが共に持つ望みとにかけて証言します。わたしは、これほどの知識と、これほど善い、これほど清らかな言葉を、だれの口からも聞いたことがありません。
+25:7 この点について信じない人が多いことを、わたしは知っています。わたし自身が話しても、信じない人々を見たからです。ですから、イエスと、わたしたちが共に持つ望みとにかけて証言します。わたしは、これほどの知識と、これほどよい、これほど混じりけのない言葉づかいを、だれの口からも聞いたことがありません。
 // 底本は「これほど」の後に「才知の」（ingenii）を角括弧に入れて刷り、紛れ込んだ注とみて除く。校注に挙がる写本は、どれもこの語を持つ。
 25.8 quamquam in Martini uirtutibus quantula est ista laudatio! nisi quod mirum est homini inlitterato ne hanc quidem gratiam defuisse.
 25:8 もっとも、マルティヌスの徳の中で、この称賛はなんと小さなものでしょう。ただ、学問のない人に、この賜物さえ欠けていなかったのは、驚くべきことです。
@@ -35,13 +35,13 @@
 26.4 nimirum ut fabris ferrariis moris est, qui inter operandum pro quodam laboris leuamine incudem suam feriunt, ita Martinus etiam, dum aliud agere uideretur, semper orabat.
 26:4 まさに、鍛冶屋には、仕事をしながら、いわば労苦を軽くするために、自分のかなとこを打つ習わしがあります。それと同じように、マルティヌスも、ほかのことをしていると見えるあいだも、いつも祈っていました。
 26.5 o uere uir beatus, in quo dolus non fuit: neminem iudicans, neminem damnans, nulli malum pro malo reddens. tantam quippe aduersum omnes iniurias patientiam adsumpserat, ut, cum esset summus sacerdos, inpune etiam ab infimis clericis laederetur, nec propter id eos aut loco umquam amouerit aut a sua, quantum in ipso fuit, caritate reppulerit.
-26:5 ああ、まことに幸いな人です。彼のうちには偽りがありませんでした。だれをもさばかず、だれをも罪に定めず、だれに対しても悪をもって悪に報いませんでした。じっさい、彼はあらゆる不当な仕打ちに対して、とても大きな忍耐を身につけていました。そのため、大祭司でありながら、いちばん下の聖職者たちからさえ傷つけられても、罰しませんでした。そのために彼らを職から退けたことも、決してありませんでした。また、自分の力の及ぶかぎり、彼らを自分の愛から締め出しませんでした。
+26:5 ああ、まことに幸いな人です。彼のうちには偽りがありませんでした。だれをもさばかず、だれをも罪に定めず、だれに対しても悪をもって悪に報いませんでした。じっさい、彼はあらゆる不当な仕打ちに対して、とても大きな忍耐を身につけていました。そのため、大祭司でありながら、いちばん下の聖職者たちからさえ傷つけられても、罰しませんでした。しかも、そのことで彼らを職から退けたことは、一度もありませんでした。また、自分の力の及ぶかぎり、彼らを自分の愛から締め出しませんでした。
 // ヨハネ一・四七、詩篇三二・二、ルカ六・三七、ローマ一二・一七 の言葉を、主語と時を替えて織り込む。底本は箇所を示さない。「大祭司」（summus sacerdos）は、監督としてのマルティヌスのこと。
 
 27.1 Nemo umquam illum uidit iratum, nemo commotum, nemo maerentem, nemo ridentem: unus idemque fuit semper, caelestem quodammodo laetitiam uultu praeferens extra naturam hominis uidebatur.
-27:1 彼が怒るのも、取り乱すのも、悲しみに沈むのも、笑うのも、見た人はだれ一人いません。彼はいつも変わらず、同じ人でした。いわば天の喜びを顔に表し、人間の本性を超えた者のように見えました。
+27:1 彼が怒るのも、取り乱すのも、悲しみに沈むのも、笑うのも、一度でも見た人はだれ一人いません。彼はいつも変わらず、同じ人でした。いわば天の喜びを顔に表し、人間の本性を超えた者のように見えました。
 27.2 numquam in illius ore nisi Christus, numquam in illius corde nisi pietas, nisi pax, nisi misericordia inerat. plerumque etiam pro eorum, qui illius obtrectatores uidebantur, solebat flere peccatis, qui remotum et quietum uenenatis linguis et uipereo ore carpebant.
-27:2 彼の口には、決してキリストのほかに何もありませんでした。彼の心には、決して、いつくしみと平和とあわれみのほかに何もありませんでした。また、彼を中傷していると見られていた人々の罪のためにさえ、しばしば涙を流しました。その人々は、人から離れて静かに過ごしている彼に、毒を含んだ舌と、まむしのような口で、かみついていたのです。
+27:2 彼の口にあるのは、いつもキリストだけでした。彼の心にあるのは、いつも、いつくしみと平和とあわれみだけでした。また、彼を中傷していると見られていた人々の罪のためにさえ、しばしば涙を流しました。その人々は、人から離れて静かに過ごしている彼に、毒を含んだ舌と、まむしのような口で、かみついていたのです。
 // 「いつくしみ」は pietas で、「敬虔」とも取れる。後の「あわれみ」（misericordia）と並ぶので、人に向ける思いと取った。
 27.3 et uere nonnullos experti sumus inuidos uirtutis uitaeque eius, qui in illo oderant, quod in se non uidebant et quod imitari non ualebant. adque, o nefas dolendum et ingemescendum, non alii fere insectatores eius, licet pauci admodum, non alii tamen quam episcopi ferebantur.
 27:3 じっさい、わたしは、彼の徳と生き方をねたむ者たちを何人か知りました。彼らは、自分のうちには見られず、見ならうこともできないものを、彼のうちに見て憎んでいました。しかも、ああ、なんと悲しく、嘆かわしい、許されないことでしょう。彼を責め立てる者は、ごくわずかとはいえ、それでも、監督たちのほかにはほとんどいない、と言われていました。
@@ -49,9 +49,9 @@
 27.4 nec uero quemquam nominari necesse est, licet nosmet ipsos plerique circumlatrent: sufficiet ut, si qui ex his haec legerit et agnouerit, erubescat. nam si irascitur, de se dictum fatebitur, cum fortasse nos de aliis senserimus.
 27:4 しかし、だれの名も挙げる必要はありません。もっとも、多くの者が、このわたしを取り囲んでほえ立てているのですが。その中のだれかがこれを読んで思い当たり、恥じ入るなら、それで十分でしょう。というのも、もし怒るなら、自分のことを言われたのだと認めることになるからです。わたしは、ほかの人々のことを考えていたのかもしれないのに。
 27.5 non refugimus autem, ut, si qui eius modi sunt, nos quoque cum tali uiro oderint.
-27:5 けれども、もしそのような者たちがいて、これほどの人と一緒にわたしをも憎むとしても、わたしはそれを避けようとは思いません。
+27:5 けれども、もしそのような者たちが、わたしのことも、これほどの人と並べて憎むとしても、わたしは避けようとは思いません。
 27.6 illud facile confido, omnibus sanctis opusculum istud gratum fore. de cetero si qui haec infideliter legerit, ipse peccabit.
-27:6 この小さな作品が、すべての聖なる人々に喜ばれることを、わたしはたやすく信じています。なお、これを信じる心なしに読む人がいれば、その人自身が罪を犯すことになるでしょう。
+27:6 この小さな作品が、すべての聖なる人々に喜ばれることを、わたしはたやすく信じています。なお、信じる心なしにこれを読む人がいれば、その人自身が罪を犯すことになるでしょう。
 27.7 ego mihi conscius sum me, rerum fide et amore Christi inpulsum ut scriberem, manifesta exposuisse, uera dixisse: paratumque, ut spero, habebit a Deo praemium, non quicumque legerit, sed quicumque crediderit.
-27:7 わたしは自分の心に知っています。わたしは、事柄への確信とキリストへの愛とに動かされて書き、明らかなことを述べ、まことのことを語りました。そして、わたしの望むところでは、神の備えられた報いを受けるのは、読む人のだれもではなく、信じる人のだれもでしょう。
+27:7 わたしは自分の心に知っています。わたしは、事柄への確信とキリストへの愛とに動かされて書き、明らかなことを述べ、まことのことを語りました。そして、わたしの望むところでは、神が備えてくださった報いを受けるのは、だれであれ、読んだ人ではなく、信じた人でしょう。
 // 「事柄への確信」（rerum fide）は「事柄の確かさ」とも取れる。
