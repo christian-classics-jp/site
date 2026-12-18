@@ -13,10 +13,10 @@
 16:4 ちょうどそのとき、マルティヌスはもう教会堂に入っていました。そこで、人々が見守り、ほかの監督たちも大勢居合わせる中、老人は声を上げて泣きながら、彼の膝にすがりついて言いました。「わたしの娘が、みじめな病で死にかけています。死そのものよりむごいことに、息だけで生きていて、体はもう死んだも同然なのです。どうか娘のところへ行って、祝福してください。あなたによって娘は健康に返されると、確信しているからです」
 // 「息」は spiritus、「体」は caro で、対になる。
 16.5 qua ille uoce confusus obstipuit et refugit dicens, hoc suae non esse uirtutis: senem errare iudicio, non esse se dignum, per quem Dominus signum uirtutis ostenderet. perstare uehementius flens pater et orare ut exanimem uisitaret:
-16:5 彼はこの言葉に戸惑い、呆然とし、しりごみして言いました。「それはわたしの力によることではない。あなたは思い違いをしている。主がわたしを通して力のしるしをお示しになるほど、わたしはふさわしい者ではない」。父はいっそう激しく泣いて食い下がり、息も絶えだえの娘を訪ねてほしいと願いました。
+16:5 彼はこの言葉に戸惑い、呆然とし、しりごみして言いました。「それはわたしの力によることではない。あなたは思い違いをしている。主がわたしを通して力のしるしをお示しになるほど、わたしはふさわしい者ではない」。父は泣きながら、いっそう激しく食い下がり、息も絶えだえの娘を訪ねてほしいと願いました。
 // マルティヌスの言葉は、原文では間接話法で、「あなた」は「老人」。
 16.6 postremo a circumstantibus episcopis ire conpulsus descendit ad domum puellae. ingens turba pro foribus expectabat, quidnam Dei seruus esset facturus.
-16:6 ついに彼は、周りに立つ監督たちに行くように強いられて、娘の家へ下って行きました。おびただしい群衆が、神のしもべは何をするのだろうかと、戸の前で待っていました。
+16:6 ついに彼は、行くようにと、周りに立つ監督たちから強いられて、娘の家へ下って行きました。おびただしい群衆が、神のしもべは何をするのだろうかと、戸の前で待っていました。
 16.7 ac primum quae erant illius familiaria in istius modi rebus arma, solo prostratus orauit. deinde aegram intuens dari sibi oleum postulat: quod cum benedixisset, in os puellae uim sancti liquoris infundit, statimque uox reddita est.
 16:7 まず彼は、床にひれ伏して祈りました。このようなときに使い慣れた、彼の武器です。次に病人をじっと見つめ、油を持って来るように求めました。そしてそれを祝福すると、聖なる油の力を娘の口に注ぎ入れました。するとすぐに、声が戻りました。
 // 「油の力」の「力」は uis で、「たっぷりの量」とも取れる。
@@ -25,17 +25,17 @@
 // 「彼が触れると」は contactu eius で、「それ（油）が触れると」とも取れる。
 
 17.1 Eodem tempore Taetradii cuiusdam proconsularis uiri seruus daemonio correptus dolendo exitu cruciabatur. rogatus ergo Martinus, ut ei manum inponeret, deduci eum ad se iubet: sed nequam spiritus nullo proferri modo de cellula, in qua erat, potuit: ita in aduenientes rabidis dentibus saeuiebat.
-17:1 同じころ、タエトラディウスという、地方総督を務めたことのある人の奴隷が、悪霊に取りつかれ、痛ましい有様で苦しんでいました。マルティヌスは、手を置いてほしいと頼まれ、その者を自分のところへ連れて来るように命じました。しかし悪い霊は、いた小部屋から、どうしても引き出せませんでした。それほど激しく、近づく人々に狂った歯で襲いかかったのです。
+17:1 同じころ、地方総督を務めたことのある人タエトラディウスの奴隷が、悪霊に取りつかれ、痛ましい有様で苦しんでいました。そこでマルティヌスは、手を置いてほしいと頼まれ、その者を自分のところへ連れて来るように命じました。しかし悪い霊を、それがいた小部屋から引き出すことは、どうしてもできませんでした。それほど激しく、霊は近づく人々に狂った歯で襲いかかったのです。
 // 「地方総督を務めたことのある」は proconsularis uir。
 17.2 tum Taetradius ad genua beati uiri aduoluitur, orans ut ad domum, in qua daemoniacus habebatur, ipse descenderet. tum uero Martinus negare se profani et gentilis domum adire posse:
-17:2 そこでタエトラディウスは、幸いな人の膝もとに身を投げ出しました。そして、悪霊に取りつかれた者のいる家へ、みずから下って来てほしいと願いました。そのときマルティヌスは、不敬な異教徒の家に行くことはできないと言って断りました。
+17:2 するとタエトラディウスは、幸いな人の膝元に身を投げ出しました。そして、悪霊に取りつかれた人のいる家へ、みずから下って来てほしいと願いました。そのときマルティヌスは、不敬な異教徒の家に行くことはできないと言って断りました。
 17.3 nam Taetradius eo tempore adhuc gentilitatis errore implicitus tenebatur. spondet ergo se, si de puero daemon fuisset exactus, Christianum fore.
 17:3 というのも、タエトラディウスはそのころ、まだ異教の誤りに縛られていたからです。そこでタエトラディウスは、もし奴隷から悪霊が追い出されたなら、自分はキリスト者になると約束しました。
 // 17:3 と 17:4 の「奴隷」は puer で、17:1 の seruus と同じ人。年の若さを言う語とは限らない。
 17.4 ita Martinus inposita manu puero inmundum ab eo spiritum eiecit. quo uiso Taetradius Dominum Iesum credidit: statimque catechumenus factus nec multo post baptizatus est, semperque Martinum salutis suae auctorem miro coluit affectu.
 17:4 こうしてマルティヌスは、奴隷に手を置き、その者から汚れた霊を追い出しました。これを見て、タエトラディウスは主イエスを信じました。すぐに洗礼志願者となり、まもなく洗礼を受けました。そして、自分に救いをもたらした人として、いつもマルティヌスを、驚くほどの愛情をもって敬いました。
 17.5 Per idem tempus in eodem oppido ingressus patris familias cuiusdam domum, in limine ipso restitit dicens, horribile in atrio domus daemonium se uidere. cui cum ut discederet imperaret et patrem familias, qui in interiore parte aedium morabatur, arripuisset, saeuire dentibus miser coepit, et obuios quosque laniare. commota domus, familia turbata, populus in fugam uersus: Martinus se furenti obiecit, ac primum stare ei imperat.
-17:5 同じころ、同じ町で、彼はある主人の家に入ろうとして、ちょうど敷居のところで立ち止まりました。そして、家の広間に恐ろしい悪霊が見えると言いました。彼が立ち去れと命じると、悪霊は、奥の間にいた家の主人^[『その家の料理人』と読む写本もある。]に取りつきました。このあわれな人は、歯をむいて荒れ狂い、出会う者をだれかれとなくかみ裂き始めました。家は騒然となり、家の奴隷たちはうろたえ、人々は逃げ出しました。マルティヌスは、荒れ狂う者の前に立ちはだかり、まず、止まるように命じました。
+17:5 同じころ、同じ町で、マルティヌスはある主人の家に入ろうとして、ちょうど敷居のところで立ち止まりました。そして、家の広間に恐ろしい悪霊が見えると言いました。彼が立ち去れと命じると、悪霊は、奥の間にいた家の主人^[『その家の料理人』と読む写本もある。]に取りつきました。このあわれな人は、歯をむいて荒れ狂い、出会う者をだれかれとなくかみ裂き始めました。家は騒然となり、家の奴隷たちはうろたえ、人々は逃げ出しました。マルティヌスは、荒れ狂う者の前に立ちはだかり、まず、止まるように命じました。
 // 「家の主人」は et patrem familias で、ヴェローナの写本だけの読み。同じ系統のほかの本は「主人の料理人」（cocum patris familias）、もう一つの系統は「家の奴隷の一人」（quendam e familia）。パウリヌス・ペトリコルディアとフォルトゥナトゥスの韻文も「料理人」とする。
 17.6 sed cum dentibus fremeret hiantique ore morsum minaretur, digitos ei Martinus in os intulit: si habes, inquit, aliquid potestatis, hos deuora.
 17:6 しかし、その人が歯を鳴らし、口を大きく開けて、かみつくぞと脅すと、マルティヌスは自分の指をその口に差し入れました。「おまえに何か力があるなら、この指を食らえ」と彼は言いました。
@@ -62,13 +62,13 @@
 // 「長官を務めたことのある」は uir praefectorius。どの長官かは書かれていない。
 // 四日熱は quartana。三日目ごと（数え方によって四日目ごと）に発作の来る熱病。
 19.2 quae res apud Arborium in tantum ualuit, ut statim puellam Deo uouerit et perpetuae uirginitati dicarit: profectusque ad Martinum puellam ei, praesens uirtutum eius testimonium, quae per absentem licet curata esset, obtulit, neque ab alio eam quam a Martino habitu uirginitatis inposito passus est consecrari.
-19:2 この出来事はアルボリウスの心を大きく動かしました。彼はすぐに娘を神にささげると誓い、生涯おとめとして生きるように献げたのです。そしてマルティヌスのもとへ旅立ち、彼の力あるわざの目の前の証しとして、娘を彼に引き合わせました。娘は、その場にいなかった彼によって、いやされたのです。また、おとめの衣を着せて聖別することを、マルティヌスのほかのだれにも許しませんでした。
+19:2 この出来事はアルボリウスの心を大きく動かしました。彼はすぐに娘を神にささげると誓い、生涯おとめとして生きるように献げたのです。そしてマルティヌスのもとへ旅立ち、彼の力あるわざを目の前で証しする者として、娘を彼に引き合わせました。彼はその場にいなかったのに、娘は彼によっていやされたのです。また、娘におとめの衣を着せて聖別することを、マルティヌスのほかのだれにも許しませんでした。
 19.3 Paulinus magni uir postmodum futurus exempli, cum oculum grauiter dolere coepisset et iam pupillam eius crassior nubes superducta texisset, oculum ei Martinus penicillo contigit pristinamque ei sanitatem sublato omni dolore restituit.
-19:3 パウリヌスは、のちに大きな手本となる人です。彼がひどく目を痛め始め、もう厚い曇りがその瞳を覆っていたとき、マルティヌスは小さな海綿で彼の目に触れました。そして痛みをすべて取り去り、もとの健康を彼に返しました。
+19:3 パウリヌスは、のちに大きな手本となる人です。彼の目がひどく痛み始め、もう厚い曇りがその瞳を覆っていたとき、マルティヌスは小さな海綿で彼の目に触れました。そして痛みをすべて取り去り、もとの健康を彼に返しました。
 // パウリヌスは、のちのノラの監督。25:4 にふたたび出る。
 // 「小さな海綿」は penicillus で、綿布や筆とも取れる。
 19.4 ipse autem cum casu quodam esset de cenaculo deuolutus et per confragosos scalae gradus decidens multis uulneribus esset adfectus, cum exanimis iaceret in cellula et inmodicis doloribus cruciaretur, nocte ei angelus uisus est eluere uulnera et salubri unguedine contusi corporis superlinire liuores: adque ita postero die restitutus est sanitati, ut nihil umquam pertulisse incommodi putaretur.
 19:4 そのマルティヌス自身が、あるとき何かのはずみで、二階の部屋から転げ落ちました。でこぼこの階段を落ちて行き、多くの傷を負いました。死んだように庵に横たわり、ひどい痛みに苦しめられていた夜、天使の姿が見えました。天使は傷を洗い、打ち身だらけの体のあざに、いやしの軟膏を塗っていました。こうして彼は翌日には健康に戻り、初めから何の災いにもあわなかったと思われるほどでした。
 // 「マルティヌス自身」は ipse だけで、原文は名を出さない。
 19.5 sed longum est ire per singula: sufficiant haec uel pauca de plurimis, satisque sit, nos et in excellentibus non subtrahere ueritatem et in multis uitare fastidium.
-19:5 しかし、一つ一つ語って行けば長くなります。とても多くの中のわずかなことですが、これで足りるとしてください。わたしが、すぐれたことでは真実を差し控えず、多くのことでは飽きさせるのを避けるなら、それで十分としてください。
+19:5 しかし、一つ一つ語って行けば長くなります。とても多くあるうちの、わずかなことですが、これで足りるとしてください。わたしが、すぐれたことでは真実を差し控えず、多くのことでは飽きさせるのを避けるということで、十分としてください。
