@@ -101,10 +101,10 @@
 | confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者。5.9 の confessorum principes は「告白者たちのかしら」 |
 | angeli / archangeli | 御使たち／御使のかしらたち（口語訳ユダ九） |
 | monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）（1.3 の habitaculum は「居所」）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
-| religio / pietas / impietas | 信心（4.1、6.3、6.6、7.4。fides の「信仰」、pietas の「敬虔」と分ける。1.4 の portus religionis は「信仰生活の港」）／敬虔（聖句でも。口語訳第一テモテ六・五 の「信心」、第二テモテ二・一六 の「不信心」は使わず、メモに書く）。7.3 の laesae pietatis は、親への「敬い」／不敬虔 |
+| religio / pietas / impietas | 信心（4.1、6.3、6.6、7.4。形容詞 religiosus は、人には「信心深い」〔6.2〕、5.6 の religiosae vetustatis は「敬虔な古さ」。fides の「信仰」、pietas の「敬虔」と分ける。1.4 の portus religionis は「信仰生活の港」）／敬虔（聖句でも。口語訳第一テモテ六・五 の「信心」、第二テモテ二・一六 の「不信心」は使わず、メモに書く）。7.3 の laesae pietatis は、親への「敬い」／不敬虔 |
 | prima fides（第一テモテ五・一二） | 最初の信仰。口語訳の「初めの誓い」では、7.4 の immutatae fidei とも、8 章の primae fidei ともつながらない |
 | rebaptizare | 洗礼を授け直す（6.4 に訳注） |
-| adinventio / vaniloquium | 新しく考え出されたこと／むだ話（口語訳第二テモテ二・一六）。profanas vocum novitates「俗悪な新しい言葉」とは別の句 |
+| adinventio / vaniloquium | 新しく考え出されたこと／むだ話（口語訳第二テモテ二・一六）。7.6 の vaniloqui は、そのままの引用なので口語訳テトス一・一〇 の「空論に走る者」。profanas vocum novitates「俗悪な新しい言葉」とは別の句 |
 | forma・formula / exemplum | 手本／例。6.1 の告白者たちの exemplum は「模範」 |
 | commonitorium | 備忘録（書名も本文も） |
 | recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
