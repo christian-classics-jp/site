@@ -4,7 +4,7 @@
 13:1 このように、ネストリオス、アポリナリオス、フォティノスは、狂った犬となって、公同の信仰に向かってほえたてます。フォティノスは、三位一体を言い表しません。アポリナリオスは、ことばの本性は変わりうるものだと言います。また、キリストに二つの実体があることを言い表しません。そして、キリストの魂の全体を、あるいは少なくとも、その魂の中の知性と理性を否定します。知性の働きの代わりをしたのは、神のことばだったと主張するのです。ネストリオスは、二人のキリストがいつもいる、あるいは、しばらくのあいだはいたと言い張ります。
 // 12 章のまとめ。pro sensu mentis「知性の働きの代わりに」は、直訳すれば「知性の感覚の代わりに」。目や耳の感覚と紛れるので「働き」とする。12:6 にはない一点。
 13.2 Ecclesia vero catholica et de deo et de salvatore nostro recta sentiens nec in trinitatis mysterio nec in Christi incarnatione blasphemat. Nam et unam divinitatem in trinitatis plenitudine et trinitatis aequalitatem in una atque eadem maiestate veneratur, et unum Christum Jesum, non duos, eundemque deum pariter atque hominem confitetur.
-13:2 しかし、公同の教会は、神についても、わたしたちの救い主についても、正しく考えています。三位一体の奥義についても、キリストの受肉についても、冒瀆しません。というのも、三位一体の完全さのうちに一つの神性をあがめ、一つの同じ威光のうちに三位一体の等しさをあがめるからです。また、二人ではなく、一人のキリスト・イエスを言い表します。そして、その同じ方が、神であり、等しく人でもあると言い表します。
+13:2 しかし、公同の教会は、神についても、わたしたちの救い主についても、正しく考えています。三位一体の奥義についても、キリストの受肉についても、冒瀆しません。というのも、三位一体の完全さのうちに一つの神性をあがめ、一つの同じ威光のうちに三位一体の等しさをあがめるからです。また、二人ではなく、一人のキリスト・イエスを言い表します。そして、その同じ方が、神であり、等しく人でもあると言い表すからです。
 13.3 Unam quidem in eo personam sed duas substantias, duas substantias sed unam credit esse personam. Duas substantias, quia mutabile non est verbum dei, ut ipsum verteretur in carnem; unam personam, ne duos profitendo filios quaternitatem videatur colere, non trinitatem.
 13:3 教会は、キリストのうちに、ペルソナは一つ、しかし実体は二つ、実体は二つ、しかしペルソナは一つだと信じています。実体が二つだというのは、神のことばは変わりうるものではなく、ことばそのものが肉に変わることはないからです。ペルソナが一つだというのは、二人の子を言い表して、三位一体ではなく四位一体を拝んでいると見られないためです。
 // 「実体は二つ」の二つ目を、初版は subsistentias とする。
@@ -32,13 +32,13 @@
 13:11 欠けるところのない人性と、わたしは言います。魂と肉を、ともにそなえているからです。しかも、その肉は、まことの肉、わたしたちの肉、母から受けた肉です。また、その魂は、理解する力をそなえ、知性と理性に富んだ魂です。ですから、キリストのうちには、ことば、魂、肉があります。しかし、この全体が、一人のキリスト、一人の神の子、わたしたちの一人の救い主、あがない主なのです。
 // 「母から受けた肉」は、肉が天から下ったという説（12:6）に、「知性と理性」は、キリストの魂にそれがなかったという説（同）に答える。
 13.12 Unus autem non corruptibili nescio qua divinitatis et humanitatis confusione, sed integra et singulari quadam unitate personae. Neque enim illa coniunctio alterum in alterum convertit atque mutavit, qui est error proprius Arrianorum, sed ita in unum potius utrumque compegit, ut manente semper in Christo singularitate unius eiusdemque personae, in aeternum quoque permaneat proprietas uniuscuiusque naturae, quo scilicet nec umquam deus corpus esse incipiat, nec aliquando corpus corpus esse desistat.
-13:12 しかし、一人であるのは、神性と人性の、本性を損なうような何かの混合によるのではありません。損なわれることのない、いわば比類のないしかたで、ペルソナが一つであることによるのです。というのも、この結びつきは、一方を他方に転化させ、変えたのではないからです。それは、アレイオス派に固有の誤りです。むしろ、両方を一つに組み合わせたのです。そのため、キリストのうちに、ただ一つの同じペルソナがいつもとどまりながら、それぞれの本性の固有性も、永遠にとどまります。すなわち、神が体になり始めることは決してなく、体が体であることをやめることも決してありません。
+13:12 しかし、一人であるのは、神性と人性の、本性を損なうような何かの混合によるのではありません。損なわれることのない、いわば比類のないしかたで、ペルソナが一つであることによるのです。というのも、この結びつきは、一方を他方に転化させ、変えたのではないからです。変えたとするのは、アレイオス派に固有の誤りです。むしろ、両方を一つに組み合わせたのです。そのため、キリストのうちに、ただ一つの同じペルソナがいつもとどまりながら、それぞれの本性の固有性も、永遠にとどまります。すなわち、神が体に変わり始めることは決してなく、体が体であることをやめることも決してありません。
 // 12:7 と 13:1 は、転化の誤りをアポリナリオスのものとする。アレイオス派は、ことばがキリストの人の魂の代わりをしたと説いたとされ、そこに転化の誤りが含まれるとみる説がある。著者は理由を言わない。
-// 「神が体になり始めることはない」は、受肉の否定ではなく、神の本性が体に変わらないこと。
+// 「神が体に変わり始めることは決してなく」は、受肉の否定ではなく、神の本性が体に変わらないこと。
 13.13 Quod etiam humanae conditionis demonstratur exemplo. Neque enim in praesenti tantum sed in futuro quoque unusquisque hominum ex anima constabit et corpore, nec tamen umquam aut corpus in animam aut anima vertetur in corpus, sed unoquoque hominum sine fine victuro, in unoquoque hominum sine fine necessario utriusque substantiae differentia permanebit.
 13:13 このことは、人間のありさまの例によっても示されます。というのも、人はだれでも、今だけでなく、来たるべき世でも、魂と体から成るからです。それでも、体が魂に変わることも、魂が体に変わることも、決してありません。むしろ、人はだれでも、終わりなく生きるので、そのだれのうちにも、二つの実体の違いは、必ず、終わりなくとどまります。
 13.14 Ita in Christo quoque utriusque substantiae sua cuique in aeternum proprietas, salva tamen personae unitate, retinenda est.
-13:14 キリストにおいても、同じように、二つの実体それぞれの固有性が、永遠に保たれなければなりません。しかも、ペルソナが一つであることは、損なわれないままです。
+13:14 キリストにおいても、これと同じです。二つの実体それぞれの固有性は、ペルソナが一つであることを損なわずに、永遠に保たれなければなりません。
 // sua「それぞれの」を、初版などは suae とする。
 
 14.1 Sed cum personam saepius nominamus et dicimus, quod deus per personam homo factus sit, vehementer verendum est, ne hoc dicere videamur, quod deus verbum sola imitatione actionis, quae sunt nostra, susceperit, et, quidquid illud est conversationis humanae, quasi adumbratus non quasi verus homo fecerit; sicut in theatris fieri solet, ubi unus plures effingit repente personas, quarum ipse nulla est.
@@ -50,10 +50,10 @@
 // 「世俗の人々の」の後に、底本は [et Manichaeorum]「およびマニ教徒の」を角括弧に入れて刷る。すべての写本にあるが、編者は後の書き込みとみる。訳さない。
 // agere は「行う」と「演じる」の両方を言う。14:1 の「行い」、ここの「演じる」「芝居」、14:9 の「演技」は、同じ語の仲間。
 14.3 Absit hoc a nobis nefarium sceleratumque ludibrium. Manichaeorum sit ista dementia, qui, phantasiae praedicatores, aiunt filium dei deum personam hominis non substantive extitisse sed actu putativo quodam et conversatione simulasse.
-14:3 このような罪深く邪悪な戯れは、わたしたちから遠ざけておきましょう。そのような愚かな狂いは、マニ教徒のものとしておけばよいのです。まぼろしを宣べるこの者たちは、こう言います。「神の子である神は、実体のある人のペルソナだったのではない。見せかけのような演技と暮らしによって、それを装ったのだ」。
-// 「実体のある」substantive を、初版などは substantiae とする。
+14:3 このような罪深く邪悪な戯れは、わたしたちから遠ざけておきましょう。そのような愚かな狂いは、マニ教徒のものとしておけばよいのです。まぼろしを宣べるこの者たちは、こう言います。「神の子である神は、実体をもって、人のペルソナだったのではない。見せかけのような演技と暮らしによって、それを装ったのだ」。
+// 「実体をもって」substantive を、初版などは substantiae とする。
 14.4 Catholica vero fides ita verbum dei hominem factum esse dicit, ut, quae nostra sunt, non fallaciter et adumbrate sed vere expresseque susciperet et, quae erant humana, non quasi aliena imitaretur sed potius ut sua gereret, et prorsus, quod agebat, hoc etiam esset, quem agebat, is esset; sicut ipsi nos quoque in eo, quod loquimur sapimus vivimus subsistimus, non imitamur homines sed sumus.
-14:4 しかし、公同の信仰は、神のことばが人となられたことを、次のように言います。ことばは、わたしたちのものを、偽りや見せかけで受け取ったのではなく、まことに、はっきりと受け取ってくださいました。人間のものを、自分のものでないかのようにまねたのではなく、むしろ、ご自身のものとして担ってくださいました。そして、まさに、なさっていたそのことが、ご自身のあり方でもありました。演じていたと言うなら、その演じていた人が、ご自身だったのです。それは、わたしたち自身が、話し、考え、生き、実在するとき、人をまねているのではなく、人であるのと同じです。
+14:4 しかし、公同の信仰は、神のことばが人となられたことを、次のように言います。ことばは、わたしたちのものを、偽りや見せかけで受け取ったのではなく、まことに、はっきりと受け取ってくださいました。人間のことを、他人のことのようにまねたのではなく、むしろ、ご自身のこととして行ってくださいました。そして、まさに、なさっていたそのことが、ご自身のあり方でもありました。演じていたと言うなら、その演じていた人が、ご自身だったのです。それは、わたしたち自身が、話し、考え、生き、実在するとき、人をまねているのではなく、人であるのと同じです。
 // quem agebat, is esset「その演じていた人が、ご自身だった」は、14:2 と 14:8 の「自分の演じるその人ではない」の裏返し。この句を欠く版もある。「演じていたと言うなら」は、断定に読まれないように補った。
 14.5 Neque enim Petrus et Joannes, ut eos potissimum nominem, imitando erant homines sed subsistendo. Neque item Paulus simulabat apostolum aut fingebat Paulum, sed erat apostolus et subsistebat Paulus.
 14:5 というのも、とくに名を挙げれば、ペテロとヨハネは、まねることによってではなく、実在することによって、人だったからです。同じように、パウロも、使徒のふりをしたのではなく、パウロを装ったのでもありません。使徒だったのであり、パウロとして実在したのです。
@@ -64,8 +64,8 @@
 // 「混ざり合うことも」は、底本の横線の区切りに従い、「一つになりながら」に掛ける。ほかの版の区切りでは「人となられた」に掛かる。
 // 「人と一つになり」は、14:9 で言う、人の本性を受け取ること。すでにいた別の人と結ばれたという説（12:10）ではない。
 14.8 Abiiciatur ergo tota penitus personae illius intelligentia, quae fingendo imitatione suscipitur, ubi semper aliud est et aliud simulatur, ubi ille, qui agit, numquam is est, quem agit.
-14:8 ですから、装って、まねることで引き受ける、あの役（ペルソナ）という意味の取り方は、すっかり捨て去らなければなりません。そこでは、いつも、実際にあるものと、装うものとが別です。そこでは、演じる者は、決して、自分の演じるその人ではありません。
+14:8 ですから、装って、まねることで引き受ける、あの役（ペルソナ）という意味の取り方は、すっかり捨て去らなければなりません。そこでは、いつも、実際にあるものと、装われるものとが別です。そこでは、演じる者は、決して、自分の演じるその人ではありません。
 14.9 Absit etenim, ut hoc fallaci modo deus verbum personam hominis suscepisse credatur, sed ita potius, ut incommutabili sua manente substantia et in se perfecti hominis suscipiendo naturam ipse caro, ipse homo, ipse persona hominis exsisteret, non simulatoria sed vera, non imitativa sed substantiva, non denique, quae cum actione desisteret, sed quae prorsus in substantia permaneret.
-14:9 というのも、神であることばが、このような偽りのしかたで人のペルソナを引き受けたなどとは、決して信じてはならないからです。むしろ、次のように信じるべきです。ご自身の実体は、変わることなくとどまっています。そして、ご自身のうちに完全な人の本性を受け取ってくださいました。ご自身が肉であり、ご自身が人であり、ご自身が人のペルソナでいらっしゃるのです。それは、見せかけのペルソナではなく、まことのペルソナです。まねたペルソナではなく、実体のあるペルソナです。そして、演技とともになくなるペルソナではなく、どこまでも実体のうちにとどまるペルソナなのです。
+14:9 というのも、神であることばが、このような偽りのしかたで人のペルソナを引き受けたなどとは、決して信じてはならないからです。むしろ、次のように信じるべきです。ご自身の実体は変わることなくとどまったまま、ご自身のうちに完全な人の本性を受け取ってくださいました。ご自身が肉であり、ご自身が人であり、ご自身が人のペルソナでいらっしゃるのです。それは、見せかけのペルソナではなく、まことのペルソナです。まねたペルソナではなく、実体のあるペルソナです。そして、演技とともになくなるペルソナではなく、どこまでも実体のうちにとどまるペルソナなのです。
 // 「人のペルソナ」は、役ではなく、まことの人だということ。13 章の「一つのペルソナ」のほかに、もう一つのペルソナがあるという意味ではない。15 章の初めが、キリストのペルソナが一つであることに戻る。
 // 「引き受けた」と「受け取って」は、どちらも suscipere。

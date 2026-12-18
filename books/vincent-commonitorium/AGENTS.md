@@ -130,7 +130,7 @@
 | aedificator / aedificatio（ecclesiae。11.12） | 教会を建てる人／建てるもの。口語訳の「徳を高める」は使わない |
 | lepra（11.12） | 重い皮膚病（ほかの本と同じ） |
 | persona | ペルソナ。『神学講話』の πρόσωπον と同じ。14 章で著者は、役者の演じる persona（仮面、役）と比べて論じるので、「位格」では論が通らない。三位一体とキリストについての訳注は、初めて出る 12.4 に付けた。役者の persona は「役（ペルソナ）」とし、14 章の初めの訳注は、役者の仮面や役をも言う語だという点だけにする。人一人を言う persona（10 章の excellentes personae、17 章の tanta persona）は「人」「人物」 |
-| substantia / consubstantialis / substantivus・subsistere | 実体／実体を同じくする／実体のある・実在する（13.8 の ex … natura subsistens は「〜から成り立つ」）。『神学講話』の οὐσία は「本質」だが、14 章で見せかけ（simulatio）と対にされ（per substantiam）、substantivus、subsistere と語をつなぐので、ラテン語の書ではこの本で「実体」とする（『護教論』22.5 と同じ）。消えない中身を言う語として通す |
+| substantia / consubstantialis / substantivus・subsistere | 実体／実体を同じくする／実体のある（「人のペルソナ」の「人」に掛かって読めない語順にする。副詞 substantive は「実体をもって」）・実在する（13.8 の ex … natura subsistens は「〜から成り立つ」）。『神学講話』の οὐσία は「本質」だが、14 章で見せかけ（simulatio）と対にされ（per substantiam）、substantivus、subsistere と語をつなぐので、ラテン語の書ではこの本で「実体」とする（『護教論』22.5 と同じ）。消えない中身を言う語として通す |
 | natura / proprietas | 本性／固有性（どちらも『神学講話』と同じ） |
 | divinitas・deitas / humanitas | 神性／人性 |
 | verbum（deus verbum、dei verbum） | ことば（神であることば、神のことば）。ヨハネ一章の引用だけ口語訳の「言」 |
@@ -142,6 +142,7 @@
 | corruptibilis / corruptio（13.12、14.6、16 章の、本性の） | 損なうような／損なわれること |
 | incommutabilis / commutatus（13.10、14.9） | 変わりえない、変わることのない／変化を受けた。退けられる conversio の「転化」と分ける |
 | agere / actio / actus（14 章） | 人を目的語にするとき（quem agit）は「演じる」、actus は「芝居」「演技」、actio は「行い」、役がなくなる話（14.9）では「演技」。imitari は「まねる」、simulare・fingere は「装う」、adumbratus・adumbrate・putativus は「見せかけの」 |
+| suscipere / gerere（14 章） | 本性や人間のもの（nostra、naturam）は「受け取る」、役やペルソナは「引き受ける」／（人間のことを）行う |
 | gratia / liberum arbitrium（24 章） | 恵み／自由意志 |
 | synodus / concilium | 会議／会議。固有の名としてのエペソの会議は「エペソ公会議」、基準として言う concilium universale は「公会議」 |
 
@@ -157,7 +158,9 @@
 - 「〜でないか、あるいは少なくとも」（vel certe、aut certe）は断りを落とさない。2.5 の omnium vel certe paene omnium「すべての、あるいは少なくともほとんどすべての」は、基準の中身に関わる。
 - eo quod、quod＋接続法で異端の者たちの言い分を伝えるところは、受けて、著者の主張と分ける。本人が主語の文は「〜と言います」「〜と言うのです」、説の中身だけを述べる文は「〜というのです」「〜といいます」。文を分けたときは、分けたどの文もこの形で終える（12.10）。13〜15 章も同じ。続く誤解や説の全体を「」に入れて常体にしてもよい（14.1、14.3）。
 - 「A でなく B」（non … sed）の対句は、両側の形をそろえる。non solum … sed etiam は「〜だけでなく、〜も」。tantum や solum のない non iam … sed（4.2）は「もう〜ではなく」。neque enim …, sed（5.8）の sed は「むしろ」で出す。
-- 奪格の独立句（9.8 の nobis auctoribus）は「〜として」で主文の動詞に掛け、別の命令や文に立てない。et hoc、idque の付け足しの強めは「しかも、〜」で出す（9.8）。
+- 奪格の独立句は主文の動詞に掛け、別の命令や文に立てない。9.8 の nobis auctoribus は「〜として」、13.14 の salva unitate は「〜を損なわずに」、14.9 の manente substantia は「〜したまま」。et hoc、idque の付け足しの強めは「しかも、〜」で出す（9.8）。
+- 否定文のすぐ後で、否定された中身を関係代名詞などが受けるとき（13.12 の qui est error proprius Arrianorum）は、「それは」で済ませず「変えたとするのは」のように中身を言い直す。
+- 神性が体や肉になることを退ける文（13.3、13.12）は「〜に変わる」とし、受肉を言う「人となる」と分ける。
 - 弟子や世間の評判として述べること（10.3 の iactitant）は、だれの言葉かが分かる形にし、著者の断定に見える「〜のことです」で切らない。
 - 著者自身が forsitan で立てて退ける問い（8.5、9.1、9.3、11.10）は、「」に入れず「もしかすると、〜でしょうか」とし、Ergo et … は「それなら、〜も…ことになります」で受ける。
 - 同格の属格（5.8 の sacerdotum, … veritatis heredum）は「A、すなわち B の C」とつながず、「この A は B です」と別の文にする。
