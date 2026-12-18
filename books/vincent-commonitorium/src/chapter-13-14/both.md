@@ -4,7 +4,7 @@
 13:1 このように、ネストリオス、アポリナリオス、フォティノスは、狂った犬となって、公同の信仰に向かってほえたてます。フォティノスは、三位一体を言い表しません。アポリナリオスは、ことばの本性は変わりうるものだと言います。また、キリストに二つの実体があることを言い表しません。そして、キリストの魂の全体を、あるいは少なくとも、その魂の中の知性と理性を否定します。知性の働きの代わりをしたのは、神のことばだったと主張するのです。ネストリオスは、二人のキリストがいつもいる、あるいは、しばらくのあいだはいたと言い張ります。
 // 12 章のまとめ。pro sensu mentis「知性の働きの代わりに」は、直訳すれば「知性の感覚の代わりに」。目や耳の感覚と紛れるので「働き」とする。12:6 にはない一点。
 13.2 Ecclesia vero catholica et de deo et de salvatore nostro recta sentiens nec in trinitatis mysterio nec in Christi incarnatione blasphemat. Nam et unam divinitatem in trinitatis plenitudine et trinitatis aequalitatem in una atque eadem maiestate veneratur, et unum Christum Jesum, non duos, eundemque deum pariter atque hominem confitetur.
-13:2 しかし、公同の教会は、神についても、わたしたちの救い主についても、正しく考えています。三位一体の奥義についても、キリストの受肉についても、冒瀆しません。というのも、三位一体の完全さのうちに一つの神性をあがめ、一つの同じ威光のうちに三位一体の等しさをあがめるからです。また、二人ではなく、一人のキリスト・イエスを言い表します。そして、その同じ方が、神であり、等しく人でもあると言い表すからです。
+13:2 しかし、公同の教会は、神についても、わたしたちの救い主についても、正しく考えています。三位一体の奥義についても、キリストの受肉についても、冒瀆しません。というのも、三位一体の完全さのうちに一つの神性をあがめ、一つの同じ威光のうちに三位一体の等しさをあがめるからです。また、二人ではなく、一人のキリスト・イエスを言い表し、その同じ方が、神であり、等しく人でもあると言い表すからです。
 13.3 Unam quidem in eo personam sed duas substantias, duas substantias sed unam credit esse personam. Duas substantias, quia mutabile non est verbum dei, ut ipsum verteretur in carnem; unam personam, ne duos profitendo filios quaternitatem videatur colere, non trinitatem.
 13:3 教会は、キリストのうちに、ペルソナは一つ、しかし実体は二つ、実体は二つ、しかしペルソナは一つだと信じています。実体が二つだというのは、神のことばは変わりうるものではなく、ことばそのものが肉に変わることはないからです。ペルソナが一つだというのは、二人の子を言い表して、三位一体ではなく四位一体を拝んでいると見られないためです。
 // 「実体は二つ」の二つ目を、初版は subsistentias とする。

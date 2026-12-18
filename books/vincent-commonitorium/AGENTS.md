@@ -141,7 +141,7 @@
 | quaternitas（13.3、16 章） | 四位一体。trinitas をもじった語で、父、二人の子、聖霊で四つになる |
 | corruptibilis / corruptio（13.12、14.6、16 章の、本性の） | 損なうような／損なわれること |
 | incommutabilis / commutatus（13.10、14.9） | 変わりえない、変わることのない／変化を受けた。退けられる conversio の「転化」と分ける |
-| agere / actio / actus（14 章） | 人を目的語にするとき（quem agit）は「演じる」、actus は「芝居」「演技」、actio は「行い」、役がなくなる話（14.9）では「演技」。imitari は「まねる」、simulare・fingere は「装う」、adumbratus・adumbrate・putativus は「見せかけの」 |
+| agere / actio / actus（14 章） | 人を目的語にするとき（quem agit）は「演じる」、actus は「芝居」「演技」、actio は「行い」、役がなくなる話（14.9）では「演技」。imitari は「まねる」、simulare・fingere は「装う」、simulatio・simulatorius は「見せかけ（の）」、imitativus は「まねた」（16 章の simulatoriae … substantivae も 14.9 とそろえる）、adumbratus・adumbrate・putativus は「見せかけの」 |
 | suscipere / gerere（14 章） | 本性や人間のもの（nostra、naturam）は「受け取る」、役やペルソナは「引き受ける」／（人間のことを）行う |
 | gratia / liberum arbitrium（24 章） | 恵み／自由意志 |
 | synodus / concilium | 会議／会議。固有の名としてのエペソの会議は「エペソ公会議」、基準として言う concilium universale は「公会議」 |
