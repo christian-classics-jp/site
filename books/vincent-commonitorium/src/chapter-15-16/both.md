@@ -22,7 +22,7 @@
 15:4 わたしは言います。ペルソナがこのように一つであることによって、同じような奥義の道理で、次のことも成し遂げられました。ことばの肉が、おとめのままの母から生まれたので、神であることばご自身が、おとめからお生まれになったのです。そう信じることは、まったく公同の信仰にかなっています。それを否むことは、この上なく不敬虔です。
 // integra matre「おとめのままの母」は、直訳すれば「損なわれていない母」。
 15.5 Quae cum ita sint, absit, ut quisquam sanctam Mariam divinae gratiae privilegiis et speciali gloria fraudare conetur. Est enim singulari quodam domini ac dei nostri filii autem sui munere verissime ac beatissime theotocos confitenda, sed non eo modo theotocos, quo impia quaedam haeresis suspicatur, quae adserit eam dei matrem sola appellatione dicendam, quae eum scilicet pepererit hominem, qui postea factus est deus, sicut dicimus presbyteri matrem aut episcopi matrem non iam presbyterum aut episcopum pariendo sed eum generando hominem, qui postea presbyter vel episcopus factus est.
-15:5 そうであれば、だれであっても、神の恵みによる特権と特別な栄光を、聖なるマリヤから奪おうとしてはなりません。というのも、マリヤは、まことに、この上なく幸いにも、神の母と言い表されるべきだからです。それは、わたしたちの主であり、神であり、しかもマリヤの子でもある方の、いわば比類のない賜物によるのです。しかし、神の母といっても、ある不敬虔な異端が考えるような意味ではありません。その異端は、マリヤは名だけで神の母と呼ばれるべきだと主張します。マリヤが産んだのは、後になって神となった人だから、というのです。それは、わたしたちが、長老の母、監督の母と言うのと同じ言い方です。この母たちは、すでに長老や監督である者を産んだのではありません。後になって長老や監督となった人を産んだのです。
+15:5 そうであれば、だれであっても、神の恵みによる特権と特別な栄光を、聖なるマリヤから奪おうとしてはなりません。というのも、マリヤは、まことに、この上なく幸いにも、神の母と言い表されるべきだからです。それは、わたしたちの主であり、神であり、しかもマリヤの子でもある方の、いわば比類のない賜物によるのです。しかし、神の母といっても、ある不敬虔な異端が考えるような意味ではありません。その異端は、マリヤは名だけで神の母と呼ばれるべきだと主張します。つまり、マリヤが産んだのは、後になって神となった人だから、というのです。それは、わたしたちが、長老の母、監督の母と言うのと同じ言い方です。この母たちは、すでに長老や監督である者を産んだのではありません。後になって長老や監督となった人を産んだのです。
 // 一人のキリストが、マリヤの神であり、マリヤの子でもある。filii autem sui の autem は付け足しの強め。
 // 初めの二つの「神の母」は theotocos、異端の言う「神の母」は dei matrem。同じ呼び名のギリシア語とラテン語。
 // 12:9 のネストリオスは「神の母」と呼ぶことを拒む。ここの異端は、名だけなら認める。著者は、だれの説かを言わない。
