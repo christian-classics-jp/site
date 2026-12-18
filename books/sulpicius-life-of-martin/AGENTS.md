@@ -61,8 +61,8 @@
 
 | 原語 | 訳 |
 |---|---|
-| uirtutes（マルティヌスの） | 力あるわざ（11.1、7.5。口語訳マタイ七・二二、『キプリアヌス小品集』と同じ）。奇跡を含む働きの全体を言う、この本の中心の語。人柄や隠れた善い行いまで含むとき（0.5、1.7 の uirtutes suas latere）は「徳」とするかを最初のページで決め、ここに書く |
-| uirtus（単数） | 力（神から来て奇跡に働く力。7.3 の adesse uirtutem、14.2 の uirtute Martini）／徳（人の生き方。1.6、10.2、25.5、27.3）。1.5 の stultae illius uirtutis はヘクトルの武勇を言う |
+| uirtutes（マルティヌスの） | 力あるわざ（11.1、7.5。口語訳マタイ七・二二、『キプリアヌス小品集』と同じ）。奇跡を含む働きの全体を言う、この本の中心の語。人に隠れて知られないもの（latere）として言うとき（0.5、1.7）は、奇跡に限らないので「徳」 |
+| uirtus（単数） | 力（神から来て奇跡に働く力。7.3 の adesse uirtutem、14.2 の uirtute Martini）／徳（人の生き方。1.6、10.2、25.5、27.3）。1.5 の stultae illius uirtutis はヘクトルの武勇を言うが、1.6 の diuinam uirtutem「神の徳」と対になるので「武徳」 |
 | signum / signum uirtutis | しるし（16.5 は「力のしるし」）。signum crucis は「十字架のしるし」（4.5、12.3） |
 | miraculum | 奇跡（13.9 の stupere miraculo） |
 | diabolus / inimicus | 悪魔／敵 |
@@ -94,7 +94,14 @@
 | cilicium | 粗布（口語訳の「荒布」。14.4 の cilicio tectus et cinere は「荒布」と「灰」）。初めて出たページで一つに決める |
 | Caesar（位）／imperator／rex | 副帝（2.2、4.1 のユリアヌス）／皇帝／皇帝（この本の rex はローマの皇帝を言う。2.2、2.5、6.7、20 章。メモに rex と書く）。主の言葉や聖句の rex は「王」 |
 | tyrannus | 暴君（4.4） |
-| saeculum | 世（1.3、3.5） |
+| saeculum / saecularis | 世（1.3、3.5）／この世の（1.1） |
+| perennis / aeternus | とこしえの／永遠の（1.1〜1.6。「とこしえの記憶」と「とこしえのいのち」が対になる） |
+| libellus | 小さな書（0 章） |
+| edere | 渡す（0.2 の、一人の相手に）／世に出す（0.6） |
+| materies・materia | 題材（0.1、0.6） |
+| conpertum | 確かめて知ったこと（1.8、1.9） |
+| excellentia / fastidium | すぐれたこと／飽きること（1.8。19.5 で同じ語が出るので揃える） |
+| aemulatio・aemulus / imitari | 競ってならおうとする思い・競ってならう者／見ならう（1.2〜1.6） |
 
 ## 文型の訳し方
 
