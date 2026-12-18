@@ -47,6 +47,7 @@
 - 読み手に向けた二人称は「あなた」。だれとも決めない二人称（10 章の quem tu prophetam … putes）も、読み手への語りかけなので「あなた」でよい。
 - 「ある人は言うだろう」（Dicet aliquis、Hic forsitan requirat aliquis）で導く問いや反論は、「」に入れて常体にし、「と、尋ねる人がいるかもしれません」などと受ける。答えは地の文の敬体。原文の問いと答えの速い運び（3 章、10 章、20 章の Quid, si …? Tunc …）は、問いを一つずつ立てて答える形のまま訳し、まとめない。
 - 異端の者たちの言葉（9 章のペラギウス派、21 章、26 章）は「」に入れて常体にし、自分たちは「われわれ」、相手は「おまえたち」。21 章の、ひそかに誘う言葉は箴言九章の女の誘いと重ねてあるので、その口調にそろえる。
+- 教父、監督、教皇の言葉の引用（5 章のアンブロシウス、6 章、28 章、30〜33 章）は『』に入れ、敬体にする。出典は本文に括弧で入れず、`// ` メモに書く。引用が章の中で節をまたぐときは、『』を節ごとに閉じず、引用の終わりで閉じる（verify の「unbalanced」の WARN は認める）。
 - 使徒の言葉を書き手がふくらませて言い直すところ（8 章、22 章、24 章）は、聖句は『』に入れ、言い直しは地の文の敬体で訳す。ただし 22 章の Custodi, inquit, propter fures … から nova まで、使徒がテモテに語り続ける形のところは、台詞として「」に入れ、常体の命令（「〜しなさい」）にし、聖句はその中で『』に入れる。inquit の挿入は「と言います」で一度受け、くり返しを減らしてよい。
 - 神、キリスト、聖霊の動作は尊敬語にする。受け身や可能と紛れる「〜られる」は避ける（「お試みになる」）。口語訳の引用の中の「試みられる」はそのままにする。異端の説を紹介するところ（12 章、15 章の一部）のキリストには尊敬語を使わない（『異端反駁』3.18 と同じ）。使徒、教父、監督、教皇には尊敬語を使わない。
 - 同じ形の句を重ねる修辞（5 章の列挙、20 章の nunc … nunc、23 章の nihil … nihil、33 章の inhaereant, adglutinentur, immoriantur）は、句の数を減らさず、短い文に分けて重ねる。接続詞なしに並ぶ名詞（universitatem antiquitatem consensionem）は「、」で並べる。
@@ -75,13 +76,16 @@
 | profanus / profanae novitates | 俗悪な（口語訳第一テモテ六・二〇 の「俗悪な」。この句をくり返し引く書なので、地の文でもそろえる）／俗悪な新しいもの。sacer、sacratus と対にされるところでは「神聖でない」を補ってよい |
 | profanas vocum novitates（第一テモテ六・二〇） | 俗悪な新しい言葉。口語訳の「俗悪なむだ話」はギリシア語の別の読みに当たり、novitates に立つ論（21 章、24 章）が通らないので言い換える。初めて引くところに `// ` メモで口語訳の文言を書き、訳注を検討する |
 | depositum / deponere | ゆだねられたもの（口語訳の「ゆだねられていること」。22 章で「何か、すなわち…」と名詞で説くので「もの」にする）／ゆだねる。1.5 の apud nos deposita も同じ |
+| signaculum / signare / dissignare（5 章） | 封印／封印する／封印を解く。「地境」としない |
+| vesania / sanitas | 狂気／健全さ（体についての 3.1 は「健康」）。4.1 と 5.6 で対にされる |
+| sacrilegus | 神聖を汚す（『護教論』『テルトゥリアヌス小品集』と同じ） |
 | traditio / tradere | 伝承（『異端反駁』と同じ。「伝統」としない）／伝える、伝え渡す |
 | lex divina・divina Lex・sacra Lex | 神の律法。旧約の律法だけでなく聖書の全体を言う（25 章で預言者や福音書まで含む）ので、2.1 に訳注を付ける。sacra Lex は「聖なる律法」 |
 | canon（scripturarum、divinus） | 正典 |
 | scriptura / eloquia divina・oracula | 聖書／神のみことば |
 | regula / regula fidei / norma / linea | 基準／信仰の基準（『異端反駁』の regula veritatis「真理の基準」とそろえる）／規範／線（2.3 の interpretationis linea は「解釈の線」） |
 | dogma / doctrina / disciplina | 教理／教え。人の資質を言うとき（2.1 の sanctitate et doctrina praestantibus viris）は「学識」／教え（『護教論』。しつけや規律を言うところは「規律」） |
-| sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」 |
+| sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」。scita と definita が並ぶ 4.6 では scita を「決まり」、5.8 の decreta et definita は「決定と定め」 |
 | sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で）／理解（教会の） |
 | interpretari / exponere | 解釈する／説き明かす。2.3 の propheticae et apostolicae interpretationis は「預言者と使徒の書の解釈」（預言者や使徒がする解釈ではない。29 章の scripturae caelestis intelligentia が言い換え） |
 | haeresis / haeretici / haeretica pravitas | 異端／異端の者たち（『異端反駁』と同じ）／異端のよこしまさ |
@@ -136,6 +140,7 @@
 - 引用はラテン語訳の形で、著者は少しずつ言い換える。口語訳の文言に当たる語がないときは、その語句を入れず、理由をメモに書く。1.1 の箴言二二・一七 は、底本は「知恵ある者の言葉にあなたの耳を傾けよ」の部分だけ。
 - 著者の引用の語が口語訳と違い、話の続きがその語に立つときは、口語訳を基に、その語だけを底本に寄せる。1.1 の申命記三二・七 は patres tuos（複数）を「父たち」とし（すぐ後の sancti patres につながる）、箴言三・一 は sermones、verba を「言葉」とする。1.3 の詩篇四六・一〇 は dominus を「主」とする。
 - 底本は詩篇をラテン語訳の番号とヘブル語の番号で並べて示す（Ps. 45 (46), 11）。節の番号も口語訳と違うことがある（口語訳では詩篇四六・一〇）。出典は口語訳の番号で示し、`// ` メモに底本の番号を書く。
+- 5.3 の liber signatus propheticus（黙示録五・一〜五）は、口語訳の「巻物」でなく「書」とする。次の liber sacerdotalis「祭司の書」（ニカイア公会議の信条）と対になるため。
 - 口語訳にない書（21 章の Sirac. 8, 17）は、底本から訳して『』に入れ、出典は `（シラ書八・一四）` の形で書く。底本の番号はラテン語訳のもので、Swete の七十人訳では八章一四節（`cache/archive.org/oldtestamentingr02swetuoft/` の OCR の l. 57362、μὴ δικάζου μετὰ κριτοῦ。欄外に 14 (17)）。
 - 26 章などの、名を挙げずに退ける恵みの説は、編者の序がアウグスティヌスの側の人々を指すとみる。論点一覧で扱い、訳の本文には補わない。
 
@@ -164,6 +169,6 @@
 | Felix / Julius / Capreolus | フェリクス／ユリウス／カプレオルス |
 | Xystus / Caelestinus | クシストゥス／ケレスティヌス |
 | Bassus et Antiochus（29 章） | バッススとアンティオコス（431 年の執政官） |
-| Bellona / Furia | ベッローナ／フリア（4 章。ローマの戦の女神と復讐の女神） |
+| Bellona / Furia | 戦の女神ベッローナ／復讐の女神フリア（4.4。「…の女神」は訳で補う） |
 | Cham / Noe / Moyses / Beseleel / Timotheus | ハム／ノア／モーセ／ベザレル／テモテ（口語訳） |
 | Sirmium / Pannoniae / Mediolanum / Carthago / Ephesus / Ariminum | シルミウム／パンノニア（『マルティヌス伝』と同じ）／ミラノ（同）／カルタゴ／エペソ（口語訳）／リミニ（底本は Ariminensis。メモに書く） |
