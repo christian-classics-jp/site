@@ -44,4 +44,4 @@ node tools/split-units.js <起こした章のファイル> books/chrysostom-on-t
 | 24-book-6-7-8 | 第六巻 7〜8 章 | [x] |
 | 25-book-6-9-11 | 第六巻 9〜11 章 | [x] |
 | 26-book-6-12 | 第六巻 12 章 | [x] |
-| 27-book-6-13 | 第六巻 13 章 | [ ] |
+| 27-book-6-13 | 第六巻 13 章 | [x] |
