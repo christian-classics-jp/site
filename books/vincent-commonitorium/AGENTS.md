@@ -83,7 +83,7 @@
 | dogma / doctrina / disciplina | 教理／教え／教え（『護教論』。しつけや規律を言うところは「規律」） |
 | sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」 |
 | sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で）／理解（教会の） |
-| interpretari / exponere | 解釈する／説き明かす |
+| interpretari / exponere | 解釈する／説き明かす。2.3 の propheticae et apostolicae interpretationis は「預言者と使徒の書の解釈」（預言者や使徒がする解釈ではない。29 章の scripturae caelestis intelligentia が言い換え） |
 | haeresis / haeretici / haeretica pravitas | 異端／異端の者たち（『異端反駁』と同じ）／異端のよこしまさ |
 | schisma / schismatici | 分裂（『キプリアヌス小品集』と同じ）／分裂の者たち |
 | error / fraus・fraudulentia / perfidia | 誤り／欺き／不信仰（『マルティヌス伝』と同じ） |
@@ -92,6 +92,7 @@
 | episcopus / antistes / presbyter / clericus / levita | 監督／監督／長老／聖職者／レビ人（執事のこと。メモに書く） |
 | papa / apostolica sedes | 教皇（この書ではローマの監督だけに付く。6 章のステファヌス、32 章のクシストゥスとケレスティヌス。当時の papa はほかの監督にも使われた呼び名なので、初めて出るところでメモに書く）／使徒座 |
 | magister / magisterium / doctor / tractator | 教師／教師の務め、教え（文脈で）／教師、教える者（magister と並ぶとき）／説き明かす者（28 章） |
+| magistri probabiles（3.4、29 章） | 認められた教師（「確からしい」ではない） |
 | confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者 |
 | monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
 | religio / pietas / impietas | 敬虔、信心（文脈で。1.4 の portus religionis は「信仰生活の港」）／敬虔／不敬虔 |
@@ -123,6 +124,7 @@
 - enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」。
 - scilicet、videlicet、id est の言い換えは「すなわち」「つまり」で受け、落とさない。このことばの説明で論が進む（8 章、10 章、22 章、24 章）。
 - quasi、velut、quidam（quaedam … tentatio、quasi generali）の和らげは、「いわば」「〜のような」で出す。比喩が重なるときは一度でよい。
+- fere は軽い「およそ」「ほとんど」で残す。2.5 の omnia fere は「およそすべて」とし、基準の根拠を崩すように強く訳さない。
 - 「〜でないか、あるいは少なくとも」（vel certe、aut certe）は断りを落とさない。2.5 の omnium vel certe paene omnium「すべての、あるいは少なくともほとんどすべての」は、基準の中身に関わる。
 - eo quod、quod＋接続法で異端の者たちの言い分を伝えるところは、「〜というのです」「〜と言います」で受け、著者の主張と分ける（12 章）。
 - 「A でなく B」（non … sed）の対句は、両側の形をそろえる。non solum … sed etiam は「〜だけでなく、〜も」。
@@ -131,6 +133,7 @@
 ## 聖書の引用
 
 - 引用はラテン語訳の形で、著者は少しずつ言い換える。口語訳の文言に当たる語がないときは、その語句を入れず、理由をメモに書く。1.1 の箴言二二・一七 は、底本は「知恵ある者の言葉にあなたの耳を傾けよ」の部分だけ。
+- 著者の引用の語が口語訳と違い、話の続きがその語に立つときは、口語訳を基に、その語だけを底本に寄せる。1.1 の申命記三二・七 は patres tuos（複数）を「父たち」とし（すぐ後の sancti patres につながる）、箴言三・一 は sermones、verba を「言葉」とする。1.3 の詩篇四六・一〇 は dominus を「主」とする。
 - 底本は詩篇をラテン語訳の番号とヘブル語の番号で並べて示す（Ps. 45 (46), 11）。節の番号も口語訳と違うことがある（口語訳では詩篇四六・一〇）。出典は口語訳の番号で示し、`// ` メモに底本の番号を書く。
 - 口語訳にない書（21 章の Sirac. 8, 17）は、底本から訳して『』に入れ、出典は `（シラ書八・一四）` の形で書く。底本の番号はラテン語訳のもので、Swete の七十人訳では八章一四節（`cache/archive.org/oldtestamentingr02swetuoft/` の OCR の l. 57362、μὴ δικάζου μετὰ κριτοῦ。欄外に 14 (17)）。
 - 26 章などの、名を挙げずに退ける恵みの説は、編者の序がアウグスティヌスの側の人々を指すとみる。論点一覧で扱い、訳の本文には補わない。

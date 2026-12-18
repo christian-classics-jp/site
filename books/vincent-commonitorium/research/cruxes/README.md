@@ -1,0 +1,23 @@
+# 校訂上の論点
+
+レランスのウィンケンティウス『備忘録』の本文で、写本と刊本の読みが分かれる箇所、構文や語の意味の取り方が分かれて訳に響く箇所、聖書や古典の引用・暗示の形が訳に影響する箇所の一覧。ページ（`src/<節>/`）ごとに `<節>.md` を置く。訳は底本（Jülicher 1895 の本文、`../julicher-1895.txt`）の読みのとおりに行い、ほかの読みは記録にとどめる。訳注は、ほかの読みを知ると一般の読者の理解が変わる箇所にだけ付ける。各項の見出しのラベルは底本テキストの行頭のラベル（章.節）。
+
+略号と資料の所在は次のとおり。資料の URL と取得情報は [../sources.md](../sources.md) にある。「l.」は各資料の OCR テキスト（`_djvu.txt` など）の行番号。
+
+- 底本：A. Jülicher 編（1895）。「p. 4, 12」は印刷ページとその行。OCR は `vincenzvonlerin00jlgoog`。本文の画像は `cache/archive.org/vincenzvonlerin00jlgoog/page/nN_w1600.jpg`（N＝印刷ページ＋19）。
+- 校注：底本の巻末の Anmerkungen zur Textkritik（pp. 53〜60）。「校注 4, 12」のように、本文のページと行で引く。OCR は上付きの数字（R¹ と R²、b¹² など）をよく読み誤るので、画像で読む。p. 53（1, 3〜5, 18）は `cache/archive.org/vincenzvonlerin00jlgoog/pages/72_full.jpg`。
+- 校注の略号（p. 53 と、編者の序 pp. XI〜XIII、OCR l. 690〜760）：
+  - s：Sichardus の 1528 年の初版。底本の本文はこれを基にする。
+  - p：Pithoeus の 1586 年の版。使った写本は C だけとみられる（序 p. XII）。
+  - b：Baluze の三つの版。b¹＝1663 年、b²＝1669 年、b³＝1684 年。
+  - R¹・R²・C・K：Baluze が使った四つの写本。C は Colbertinus（もと Pithoeus のもの。序 p. XII、l. 727）。R¹ は Migne の注が「古い Codex Regius」、R² は「新しい」ほうと呼ぶもの（1.1 の箴言三・一 の読みが校注と一致する）。K は、Migne の序が挙げる残りの一つ、コルビーの修道院の写本とみられる（PL 50 l. 52742〜52750、53399）。底本の編者は写本を自分では見ていない。
+  - i：写本の根拠のない流布本の読み（多くは Costerius 1552 年）。
+  - nach は「〜に従って」、om. は「欠く」、vgl. は「参照」、末尾の「— ?」は編者が決めかねている印。
+  - 校注は、使った刊本から分かる異読を漏れなく挙げる方針（綴りの違いと誤植を除く。序 p. XIII、l. 750〜754）。R¹・R²・C・K は、Baluze の注から分かる分だけ。
+- 底本の索引（Register）：巻末の語の索引。編者の語の取り方が分かる。1〜3 章にかかわる項目は OCR の l. 4480〜6635 の間にある（indicere は l. 5534、Lex は l. 5650、sancti は l. 6304）。
+- Migne：PL 50（1846）。本文は col. 637 から（OCR l. 53408〜）。前に載る Galland の序（Migne が再録したもの）は、Baluze の 1684 年の版を使ったと言う（l. 52740〜52744）が、校注から推す b³ と食い違うところがある（3.3 の concilii）。底本の編者は、新しい版はほとんどが b³ を写そうとしたもので、Galland の版でも誤りがないわけではなく、Migne の本文は比較的信頼できるとする（序 p. XII、l. 704〜713）。b³ の実物は見ていない。注に Baluze の注（Bal.）を含む。
+- Oxford 1851：`vincentiilirine00vincgoog`。この OCR とスキャンは、p. 1 の後が p. 6〜9、その次が p. 24 で、間の本文（1.1 の終わり〜1.6 の初めと、3 章〜6 章の終わり近く）がない。1.1 の初め、1.6〜1.7、2 章には使える。欠けた部分については何の証拠にもならない。
+- NPNF：C. A. Heurtley の英訳（`cache/ccel.org/npnf211.txt`）。1〜3 章は l. 11337〜11514。
+- ウルガタ：Clementine 版の電子テキスト（`cache/raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml`。全文が 1 行目に入っているので、章と節で引く）。
+- Swete I・II：七十人訳の OCR（`cache/archive.org/oldtestamentingr01swetuoft/`、`oldtestamentingr02swetuoft/`）。
+- L&S：Lewis & Short、A Latin Dictionary（1879）の電子テキスト（`cache/raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml`）。「l.」はこのファイルの行番号。語義の事実だけを使う。
