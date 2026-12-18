@@ -28,7 +28,7 @@
 9:6 その詩篇はこうでした。『あなたは、敵たちに備えて、みどりごと、ちのみごとの口によって、さんびを全うされました。敵と弁護する者^[『弁護する者』の原語デフェンソルは、反対した監督の名と同じ。]とを打ち倒すためです』（詩篇八・二）。これが読まれると、民の叫びが上がり、反対する側は混乱に陥りました。
 // 底本の番号は Ps. 8, 3。口語訳は「恨みを晴らす者とを静めるため」だが、底本は inimicum et defensorem で、監督の名との語呂合わせが分かるように「弁護する者」とした。口語訳の「とりで」に当たる語は底本にない。「さんびを全うされた」（perfecisti laudem）と「打ち倒す」（destruas）は、9:7 と同じ語にそろえた。
 9.7 adque ita habitum est, diuino nutu psalmum hunc lectum fuisse, ut testimonium operis sui Defensor audiret, qui ex ore infantium adque lactantium, in Martino Domini laude perfecta, et ostensus pariter et destructus esset inimicus.
-9:7 そこで人々は、この詩篇は神の御旨によって読まれたのだと考えました。デフェンソルに、彼自身の行いについての証言を聞かせるためだった、というのです。みどりごと、ちのみごとの口によって、マルティヌスにおいて主へのさんびが全うされました。それとともにデフェンソルは、敵であることを示され、同時に打ち倒されたからです。
+9:7 そこで人々は、この詩篇は神の御旨によって読まれたのだと考えました。デフェンソルに、彼自身の行いについての証言を聞かせるためだった、というのです。みどりごと、ちのみごとの口によって、マルティヌスにおいて主へのさんびが全うされました。そしてデフェンソルは、敵であることを示されると同時に、打ち倒されたからです。
 // 終わりは底本の qui … esset で、主語はデフェンソル。quia … est（敵が示され、打ち倒されたから）と読む写本と流布本もあり、英訳はこれに従う。
 
 10.1 Iam uero sumpto episcopatu qualem se quantumque praestiterit, non est nostrae facultatis euoluere. idem enim constantissime perseuerabat qui prius fuerat.
@@ -56,16 +56,16 @@
 // 祭司は sacerdos で、監督のこと。
 
 11.1 Sed ut reliquas uirtutes eius, quas in episcopatu egit, adgrediar, erat haut longe ab oppido proximus monasterio locus, quem falsa hominum opinio, uelut consepultis ibi martyribus, sacrauerat:
-11:1 さて、彼が監督の職にあって行った、ほかの力あるわざに取りかかりましょう。町から遠くない、修道の住まいのすぐ近くに、一つの場所がありました。殉教者たちがそこに葬られているという、人々の誤った思い込みによって、聖なる場所とされていました。
+11:1 さて、彼が監督の職にあって行った、ほかの力あるわざに取りかかりましょう。町から遠くない、修道の住まいのすぐ近くに、一つの場所がありました。殉教者たちがそこにともに葬られているという、人々の誤った思い込みによって、聖なる場所とされていました。
 11.2 nam et altare ibi a superioribus episcopis constitutum habebatur. sed Martinus non temere adhibens incertis fidem, ab his, qui maiores natu erant, presbyteris uel clericis flagitabat nomen sibi martyris, tempus passionis ostendi: grandi se scrupulo permoueri, quod nihil certi constans sibi maiorum memoria tradidisset.
-11:2 というのも、そこには、以前の監督たちの設けた祭壇までもあったからです。しかしマルティヌスは、不確かなことを軽々しく信じませんでした。年長の長老や聖職者たちに、その殉教者の名と、苦しみを受けた時を示すように、しきりに求めました。先人の言い伝えが、一致した確かなことを何も伝えていないので、大きなためらいを覚える、と言うのです。
+11:2 というのも、そこには、以前の監督たちの設けた祭壇までもあったからです。しかしマルティヌスは、不確かなことを軽々しく信じませんでした。年長の長老や聖職者たちに、その殉教者の名と、苦しみを受けた時を示すように、しきりに求めました。先人の一貫した言い伝えからは、確かなことが何も伝わっていないので、大きなためらいを覚える、と言うのです。
 // 「設けた祭壇があった」は constitutum habebatur。「設けたとされていた」とも取れ、英訳はこれに従う。祭壇そのものは 11:5 で取り除かれる。
 11.3 cum aliquandiu ergo a loco illo se abstinuisset, nec derogans religioni, quia incertus erat, nec auctoritatem suam uulgo adcommodans, ne superstitio conualesceret, quodam die paucis secum adhibitis fratribus ad locum pergit.
-11:3 そこで彼は、しばらくのあいだ、その場所に近づきませんでした。確かでなかったので、人々の敬いを損なうことはしませんでした。また、迷信が強まらないように、自分の権威を民衆に貸すこともしませんでした。そしてある日、少数の兄弟を連れて、その場所へ行きました。
+11:3 そこで彼は、しばらくのあいだ、その場所に近づきませんでした。彼には確かなことが分からなかったので、人々の敬いを損なうことはしませんでした。また、迷信が強まらないように、自分の権威を民衆に貸すこともしませんでした。そしてある日、少数の兄弟を連れて、その場所へ行きました。
 // 敬いは religio。
 11.4 dehinc super sepulchrum ipsum adstans orauit ad Dominum, ut quis esset uel cuius meriti esset sepultus ostenderet. tum conuersus ad laeuam uidet prope adsistere umbram sordidam, trucem: imperat nomen meritumque loqueretur. nomen edicit, de crimine confitetur: latronem se fuisse, ob scelera percussum, uulgi errore celebratum: sibi nihil cum martyribus esse commune, cum illos gloria, se poena retineret.
-11:4 それから彼は、墓のすぐ上に立って主に祈り、葬られているのがだれで、どんな行いの人だったのかを示してくださいと願いました。そのとき左のほうを向くと、汚れた荒々しい影が、すぐそばに立っているのが見えました。彼は、名と行いを語るように命じました。影は名を告げ、罪を白状しました。「わたしは強盗で、悪事のために処刑され、民衆の誤りによってあがめられてきました。殉教者たちとは何の関わりもありません。あの方々は栄光のうちに、わたしは罰のうちに、とどめられているのです」
+11:4 それから彼は、まさにその墓の上に立って主に祈りました。葬られているのがだれで、どんな行いの人だったのかを示してくださいと願ったのです。そのとき左のほうを向くと、汚れた荒々しい影が、すぐそばに立っているのが見えました。彼は、名と行いを語るように命じました。影は名を告げ、罪を白状しました。「わたしは強盗で、悪事のために処刑され、民衆の誤りによってあがめられてきました。殉教者たちとは何の関わりもありません。あの方々は栄光のうちに、わたしは罰のうちに、とどめられているのです」
 // 影の言葉は、原文では間接話法。
 // 行いは meritum で、良い行いにも悪い行いにも言う語。
 11.5 mirum in modum uocem loquentis qui aderant audiebant, personam tamen non uidebant. tum Martinus quid uidisset exposuit iussitque ex eo loco altare, quod ibi fuerat, submoueri, adque ita populum superstitionis illius absoluit errore.
-11:5 驚くべきことに、居合わせた人々は、語る者の声は聞きましたが、姿は見ませんでした。それからマルティヌスは、見たことを話し、そこにあった祭壇をその場所から取り除くように命じました。こうして彼は、民をその迷信の誤りから解き放ちました。
+11:5 驚くべきことに、居合わせた人々は、語る者の声は聞きましたが、姿は見えませんでした。それからマルティヌスは、見たことを話し、そこにあった祭壇をその場所から取り除くように命じました。こうして彼は、民をその迷信の誤りから解き放ちました。
