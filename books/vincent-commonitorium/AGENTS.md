@@ -50,7 +50,7 @@
 - 教父、監督、教皇の言葉の引用（5 章のアンブロシウス、6 章、28 章、30〜33 章）は『』に入れ、敬体にする。出典は本文に括弧で入れず、`// ` メモに書く。引用が章の中で節をまたぐときは、『』を節ごとに閉じず、引用の終わりで閉じる（verify の「unbalanced」の WARN は認める）。
 - パウロなどの聖句をいくつもつなぐところ（7.5〜7.8）は、底本の字体で分ける。語句が全部斜体のままの引用は『』に入れる。著者が語尾を変えて自分の文に織り込んだところ（立体が混じる）は『』に入れず、口語訳の語を使って敬体で訳す。どちらにも、箇所ごとに出典を本文に付ける。つなぎの語（「この者たちは」「また」）は訳で補う。聖句の『』が節をまたぐときも、引用の終わりで閉じる（verify の「unbalanced」の WARN は認める）。聖句の文言で 60 字を超える WARN も認める。
 - 使徒の言葉を書き手がふくらませて言い直すところ（8 章、22 章、24 章）は、聖句は『』に入れ、言い直しは地の文の敬体で訳す。ただし 22 章の Custodi, inquit, propter fures … から nova まで、使徒がテモテに語り続ける形のところは、台詞として「」に入れ、常体の命令（「〜しなさい」）にする。くり返し引かれる聖句（Depositum, inquit, custodi）と著者の問い（Quid est depositum?）は、台詞を閉じて地の文に出し、聖句は『』に入れて「と言います」で受ける。この章の台詞と、21 章の異端の者たちの言葉が節をまたぐときも、終わりで閉じる（verify の「unbalanced」の WARN は認める）。
-- 神、キリスト、聖霊の動作は尊敬語にする。受け身や可能と紛れる「〜られる」は避ける（「お試みになる」）。神が主語の sinere、pati、permittere は「お許しになる」とし、「しておかれる」としない。神やことばが主語の受け身（15.3、16.6 の factus）は、「ご自身が造られ」では尊敬語と紛れるので、「〜そのものが造られ」「造られた方となり」とする。同じ一人を指す同格（15.5 の domini ac dei nostri filii autem sui）は、「方」を一度だけ使ってまとめる。口語訳の引用の中の「試みられる」はそのままにする。異端の説や、退ける誤解を述べるところ（12 章、14.1、14.3、15 章の一部）のことばとキリストには尊敬語を使わない（『異端反駁』3.18 と同じ）。使徒、教父、監督、教皇には尊敬語を使わない。
+- 神、キリスト、聖霊の動作は尊敬語にする。受け身や可能と紛れる「〜られる」は避ける（「お試みになる」）。神が主語の sinere、pati、permittere は「お許しになる」とし、「しておかれる」としない。神の知恵やいつくしみが主語のとき（23.6、23.16）も尊敬語にする。神やことばが主語の受け身（15.3、16.6 の factus）は、「ご自身が造られ」では尊敬語と紛れるので、「〜そのものが造られ」「造られた方となり」とする。同じ一人を指す同格（15.5 の domini ac dei nostri filii autem sui）は、「方」を一度だけ使ってまとめる。口語訳の引用の中の「試みられる」はそのままにする。異端の説や、退ける誤解を述べるところ（12 章、14.1、14.3、15 章の一部）のことばとキリストには尊敬語を使わない（『異端反駁』3.18 と同じ）。使徒、教父、監督、教皇には尊敬語を使わない。
 - 同じ形の句を重ねる修辞（5 章の列挙、20 章の nunc … nunc、23 章の nihil … nihil、33 章の inhaereant, adglutinentur, immoriantur）は、句の数を減らさず、短い文に分けて重ねる。接続詞なしに並ぶ名詞（universitatem antiquitatem consensionem、22.6 の ingenio exercitatione doctrina）は「、」で並べ、「と」でつながない。列の終わりの postremo は「そして」。
 - ラテン語どうしの語呂合わせ（literas … lituras、nove … nova）は、訳で通じなければ意味だけを訳し、`// ` メモに原語を書く。
 - 修辞疑問は「〜でしょうか」「〜ではありませんか」で終え、「？」は使わない。感嘆の文の「！」も、敬体の文の調子で足りるなら使わない。
@@ -83,11 +83,11 @@
 | traditio / tradere | 伝承（『異端反駁』と同じ。「伝統」としない）／伝える、伝え渡す |
 | lex divina・divina Lex・sacra Lex | 神の律法。旧約の律法だけでなく聖書の全体を言う（25 章で預言者や福音書まで含む）ので、2.1 に訳注を付ける。sacra Lex は「聖なる律法」 |
 | canon（scripturarum、divinus） | 正典 |
-| scriptura / eloquia divina・oracula | 聖書／神のみことば |
+| scriptura / eloquia divina・oracula | 聖書／神のみことば。23.18 の scripturae chirographum は聖書でなく、会議の決定などの書いたものなので「書かれた証書」 |
 | regula / regula fidei / norma / linea | 基準／信仰の基準（『異端反駁』の regula veritatis「真理の基準」とそろえる）／規範／線（2.3 の interpretationis linea は「解釈の線」） |
 | dogma / doctrina / disciplina | 教理／教え。人の資質を言うとき（2.1 の sanctitate et doctrina praestantibus viris）は「学識」／教え（『護教論』。しつけや規律を言うところは「規律」） |
-| sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」。18.3 の sententiae（テルトゥリアヌスの名文句）は「格言」。scita と definita が並ぶ 4.6 では scita を「決まり」、5.8 の decreta et definita は「決定と定め」 |
-| sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で）／理解（教会の） |
+| sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」。18.3 の sententiae（テルトゥリアヌスの名文句）は「格言」。scita と definita が並ぶ 4.6 では scita を「決まり」、5.8 の decreta et definita は「決定と定め」。23.8 の definitio（教理の中身が定まっていること）も「定め」 |
+| sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で。intelligentia と並ぶ 23.3 と、23.18 の fidei sensus は「意味」、catholicus sensus は「公同の理解」、23.8 の、手足と並ぶ sensus は「感覚」）／理解（教会の） |
 | interpretari / exponere | 解釈する／説き明かす。2.3 の propheticae et apostolicae interpretationis は「預言者と使徒の書の解釈」（預言者や使徒がする解釈ではない。29 章の scripturae caelestis intelligentia が言い換え）。異端の説などについての exponere（12 章）は「述べる」 |
 | haeresis / haeretici / haeretica pravitas | 異端／異端の者たち（『異端反駁』と同じ）／異端のよこしまさ |
 | schisma / schismatici | 分裂（『キプリアヌス小品集』と同じ）／分裂の者たち |
@@ -101,7 +101,7 @@
 | confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者。5.9 の confessorum principes は「告白者たちのかしら」 |
 | angeli / archangeli | 御使たち／御使のかしらたち（口語訳ユダ九） |
 | monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）（1.3 の habitaculum は「居所」）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
-| religio / pietas / impietas | 信心（4.1、6.3、6.6、7.4。形容詞 religiosus は、人には「信心深い」〔6.2〕、5.6 の religiosae vetustatis は「敬虔な古さ」。fides の「信仰」、pietas の「敬虔」と分ける。1.4 の portus religionis は「信仰生活の港」）／敬虔（聖句でも。口語訳第一テモテ六・五 の「信心」、第二テモテ二・一六 の「不信心」は使わず、メモに書く）。7.3 の laesae pietatis は、親への「敬い」／不敬虔 |
+| religio / pietas / impietas | 信心（4.1、6.3、6.6、7.4。形容詞 religiosus は、人には「信心深い」〔6.2〕、5.6 の religiosae vetustatis は「敬虔な古さ」。21 章と 23 章の、教えとして信じ守るものの全体を言う religio も「信心」で通し、23.8 の christiana religio は「キリスト教の信心」。fides の「信仰」、pietas の「敬虔」と分ける。1.4 の portus religionis は「信仰生活の港」）／敬虔（聖句でも。口語訳第一テモテ六・五 の「信心」、第二テモテ二・一六 の「不信心」は使わず、メモに書く）。7.3 の laesae pietatis は、親への「敬い」。23.16 の divina pietas は、神の「いつくしみ」／不敬虔 |
 | prima fides（第一テモテ五・一二） | 最初の信仰。口語訳の「初めの誓い」では、7.4 の immutatae fidei とも、8 章の primae fidei ともつながらない |
 | rebaptizare | 洗礼を授け直す（6.4 に訳注） |
 | adinventio / vaniloquium | 新しく考え出されたこと（動詞 adinvenire は「考え出す」。11.12）／むだ話（口語訳第二テモテ二・一六）。7.6 の vaniloqui は、そのままの引用なので口語訳テトス一・一〇 の「空論に走る者」。profanas vocum novitates「俗悪な新しい言葉」とは別の句 |
@@ -114,7 +114,7 @@
 | fides（人やその主張への。17.3） | 信用。「信仰」としない |
 | commonitorium | 備忘録（書名も本文も） |
 | recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
-| evangelizare / adnuntiare | 宣べ伝える／告げ知らせる。著者は同じことに使い、24 章と 33 章ではガラテヤ一・九 を adnuntiaverit で引く |
+| evangelizare / adnuntiare / praedicare | 宣べ伝える／告げ知らせる／宣べる。著者は同じことに使い、24 章と 33 章ではガラテヤ一・九 を adnuntiaverit で引く |
 | accipere / semel（信仰について） | 受ける（ガラテヤ一・九 の accepistis も。口語訳の「受けいれた」は使わない）／一度。semel の付く受け身は「一度伝えられ、受けられた」と完了の形にし、「〜てきた」としない（21.1） |
 | cauta・sancta（cavere、sancire の受け身。9 章） | 定められた |
 | damnare | 退ける（教えや誤りを）。人についての裁きは「有罪とする」 |
@@ -126,7 +126,7 @@
 | anathema（sit）/ anathemare | のろわるべきである（口語訳ガラテヤ一・八）／のろわれた者とする。16 章の Anathema … Photino は「フォティノスはのろわるべきである」。宣言なので、地の文の敬体の中でもこの文だけ常体にし、掛かる分詞は「この者は、〜」と次の文で受ける |
 | beatus / benedictus / inquam（16 章） | 幸いな／祝福された。Beata … ecclesia の五度のくり返しは、「（わたしは言います。）教会は幸いです。」の短い文を五度とも出す |
 | haereses（第一コリント一一・一九）/ probati | 異端／試された者（『キプリアヌス小品集』と同じ。口語訳の「分派」「ほんとうの者」では論が通らない） |
-| profectus / proficere / permutatio / mutare | 進歩／進歩する（7.7〜7.8 の、不敬虔へ proficiunt と、それ以上は proficiunt は、どちらも「進む」）／変質（23 章で対にされる。「変化」ではなく、別のものになること）／変える。人のそなえる profectus（11.4）は「長所」 |
+| profectus / proficere / permutatio / mutare | 進歩／進歩する（7.7〜7.8 の、不敬虔へ proficiunt と、それ以上は proficiunt は、どちらも「進む」）／変質（23 章で対にされる。「変化」ではなく、別のものになること。動詞 permutare は「変質させる」、commutare〔23.13〕は「別のものに変える」。23.4 の status habitusque mutetur は、許される側の変わりようなので「変質」を使わない）／変える。人のそなえる profectus（11.4）は「長所」 |
 | nove … nova（22 章） | 新しい言い方で…新しいことを |
 | trinitas / unitas trinitatis / trinitatis plenitudo | 三位一体／三位一体が一つであること／三位一体の完全さ（12.4、13 章） |
 | unus（神とキリストについて） | unus deus は「唯一の神」（16.3、16.7）、unus Christus は「一人のキリスト」、本性や実体やペルソナが一つなのは「一つ」。「一人の神」は、ペルソナが一つと読めるので使わない |
@@ -140,9 +140,14 @@
 | sancti（populus と対になるとき。11.2） | 聖なる人々。「聖徒」としない |
 | aedificator / aedificatio（ecclesiae。11.12） | 教会を建てる人／建てるもの。口語訳の「徳を高める」は使わない |
 | lepra（11.12） | 重い皮膚病（ほかの本と同じ） |
-| persona | ペルソナ。『神学講話』の πρόσωπον と同じ。14 章で著者は、役者の演じる persona（仮面、役）と比べて論じるので、「位格」では論が通らない。三位一体とキリストについての訳注は、初めて出る 12.4 に付けた。役者の persona は「役（ペルソナ）」とし、14 章の初めの訳注は、役者の仮面や役をも言う語だという点だけにする。人一人を言う persona（10 章の excellentes personae、17 章の tanta persona）は「人」「人物」 |
+| persona | ペルソナ。『神学講話』の πρόσωπον と同じ。14 章で著者は、役者の演じる persona（仮面、役）と比べて論じるので、「位格」では論が通らない。三位一体とキリストについての訳注は、初めて出る 12.4 に付けた。役者の persona は「役（ペルソナ）」とし、14 章の初めの訳注は、役者の仮面や役をも言う語だという点だけにする。人一人を言う persona（10 章の excellentes personae、17 章の tanta persona、23.4）は「人」「人物」 |
 | substantia / consubstantialis / substantivus・subsistere | 実体／実体を同じくする／実体のある（「人のペルソナ」の「人」に掛かって読めない語順にする。副詞 substantive は「実体をもって」）・実在する（13.8 の ex … natura subsistens は「〜から成り立つ」）。『神学講話』の οὐσία は「本質」だが、14 章で見せかけ（simulatio）と対にされ（per substantiam）、substantivus、subsistere と語をつなぐので、ラテン語の書ではこの本で「実体」とする（『護教論』22.5 と同じ）。消えない中身を言う語として通す |
-| natura / proprietas | 本性／固有性（どちらも『神学講話』と同じ） |
+| natura / proprietas | 本性／固有性（どちらも『神学講話』と同じ）。23 章の、教理や芽の proprietas は「固有の性質」、23.18 の呼び名の proprietas は「的確さ」 |
+| numerus（23 章） | 23.4 の numeri は、全体を作る「部分」。numerus aetatis は「年齢の数」、membrorum numerus は「手足の数」 |
+| institutio / distinctio（23 章） | 教え（21.1 の terrena institutio は「地上の制度」）／細やかな区別（仕上げではっきり分かれること。16 章の三位一体と本性の distinctio は「区別」） |
+| informare / expressus・enucleatus / confirmatus（23.16） | 下描きする（「形のない」ではない）／言い表された・説き明かされた／確かにされた（firmare の「確かにする」とそろえる） |
+| excolere / limare・polire（23 章） | 手入れする（畑にも、教理にも）／やすりをかける・磨く |
+| consignare（6.6、23.18） | 引き渡す |
 | divinitas・deitas / humanitas | 神性／人性 |
 | verbum（deus verbum、dei verbum） | ことば（神であることば、神のことば）。ヨハネ一章の引用だけ口語訳の「言」 |
 | theotocos / christotocos | 神の母（テオトコス）／キリストの母（クリストトコス）。12 章で初めて出るところだけ括弧の読みを付ける。「神の母」は『神学講話』と同じ |
@@ -159,11 +164,12 @@
 
 ## 文型の訳し方
 
-- 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。目的の「ため」は、分詞でなく ut 節の主動詞に付ける（1.4 の placantes … vitare possimus は「避けられるようになるため」）。「こうして」で結果に変えない（7.1）。長い目的の節は「次のため」と予告せず、主動詞の目的を「〜ためです」と先に出し、関係節の描写は後の文に回す（20.6）。仮定を挟む長い理由の文でも「〜からです」を落とさない（15.1）。奥義や教えの中身を言う quod 節は、「その奥義とは、次のことです」と中身を先に出し、中の propter の句は後から「〜からです」で付ける（15.6）。関係節の videant、cognoverit など、認める側の動詞は「見える」「分かる」と出し、関係節を理由の文に変えない（1.7、3.4）。
+- 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。目的の「ため」は、分詞でなく ut 節の主動詞に付ける（1.4 の placantes … vitare possimus は「避けられるようになるため」）。「こうして」で結果に変えない（7.1）。長い目的の節は「次のため」と予告せず、主動詞の目的を「〜ためです」と先に出し、関係節の描写は後の文に回す（20.6）。仮定を挟む長い理由の文でも「〜からです」を落とさない（15.1）。奥義や教えの中身を言う quod 節は、「その奥義とは、次のことです」と中身を先に出し、中の propter の句は後から「〜からです」で付ける（15.6）。教えや決まりを言う ut 節の中の、接続法の関係節（23.8 の quod … admittat … sustineat）は、「〜からです」にせず、「〜てはなりません」「〜べきです」と求めの形を続ける。関係節の videant、cognoverit など、認める側の動詞は「見える」「分かる」と出し、関係節を理由の文に変えない（1.7、3.4）。
 - omnes は、基準の文（2.4）では「すべての人」。祭司や教師など、限った人々を受けるとき（2.5、3.4、28〜29 章）は「その全員」「すべての祭司と教師」とし、だれの全員かを示す。
 - enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。修辞疑問の前の nam（5.5）と enim（18.1）も「というのも、〜でしょうか」で残す。quamobrem は、分けた初めの文でなく、主動詞の文に付ける（17.15）。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」（7.4 のように、脱線の終わりを言う文のすぐ後も）。
 - 文を分けるとき、ut opinor などの挿入は、掛かる動詞の文に付け、事実として述べた部分に付けない（6.5）。tantus や tam の列挙を受ける ut は、「これほどのものがそろっていたのです」のように受け直し、「ですから」だけでつながない（6.8）。結果の ut の中に譲歩の etsi があるとき（17.18）は、「そのため、〜」で結果を先に出し、「たとえ〜としてもです」を後に付ける。間接疑問（quam、quanta）は「どれほど〜かということです」で受け、独立した感嘆の文にしない（6.3、7.5）。
 - scilicet、videlicet、id est の言い換えは「すなわち」「つまり」で受け、落とさない。Quid est …? に答える Id est, quod …（22.4）は言い換えでなく答えなので、「それは、〜もの」とする。このことばの説明で論が進む（8 章、10 章、22 章、24 章）。
+- hoc unum … ut（23.16）の中身は ut 節の動詞で出し、動名詞の奪格（tractando）は「〜して」と従える。quoque の「も」は直前の語に付け、主語に移さない（23.10 の triticei quoque dogmatis は「同じく麦である教理」）。「疑いはない」と先に言うときは、その中身をすぐ後に置く（23.6）。
 - quasi、velut、quidam（quaedam … tentatio、quasi generali）の和らげは、「いわば」「〜のような」で出す。だれが何にたとえられるかが紛れるときは、「〜と見て」「〜から逃げるように」と開く（11.8）。比喩が重なるときは一度でよい。形容詞に付く quidam（17.11 の incredibili quadam、18.2 の mira quadam）も「いわば」。人に付く quidam（10.1 の excellentes quaedam personae、10.6 の quosdam magistros）は「ある」で残す。
 - fere は軽い「およそ」「ほとんど」で残す。2.5 の omnia fere は「およそすべて」とし、基準の根拠を崩すように強く訳さない。
 - 「〜でないか、あるいは少なくとも」（vel certe、aut certe）は断りを落とさない。2.5 の omnium vel certe paene omnium「すべての、あるいは少なくともほとんどすべての」は、基準の中身に関わる。
