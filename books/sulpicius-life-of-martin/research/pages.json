@@ -4,70 +4,70 @@
   "base": "books/sulpicius-life-of-martin/research/halm-1866.txt",
   "digitized": false,
   "english_name": "NPNF 第 2 集第 11 巻の英訳（A. Roberts 訳）。章の番号（1〜27）は底本と同じで、献呈の手紙（Preface to Desiderius）がこの訳の 0 章にあたる。節の番号はない。各章に底本にない題が付く。脚注は章の後にあり、1 章の脚注 [2] と 27 章の脚注 [43] は長い。Halm 1866 のほかに古い刊本も参照した訳なので、底本と違う読みに従うところがある（2.2 の皇帝の名は底本 Constantio、英訳 Constantine）。英訳と底本の違いは、訳の誤りとは限らない",
-  "print_name": "Halm 1866 の印刷版（CSEL 1 の pp. 109〜137。画像の番号＝印刷ページ＋10）",
+  "print_name": "Halm 1866 の印刷版（CSEL 1 の pp. 109〜137。上に本文、下に聖書の箇所と校注）。images の番号は archive.org のページ画像 page/nN_w1600.jpg の N（＝印刷ページ＋10）で、IIIF の番号ではない",
   "pages": [
     {
       "id": "chapter-00-01",
       "spec": "0-1",
       "english": "cache/ccel.org/npnf211.txt:212-385",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6037-6189",
-      "images": "sulpiciiseveril00halmgoog:119-121"
+      "images": "sulpiciiseveril00halmgoog:0119-0121"
     },
     {
       "id": "chapter-02-04",
       "spec": "2-4",
       "english": "cache/ccel.org/npnf211.txt:386-560",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6171-6418",
-      "images": "sulpiciiseveril00halmgoog:121-125"
+      "images": "sulpiciiseveril00halmgoog:0121-0125"
     },
     {
       "id": "chapter-05-07",
       "spec": "5-7",
       "english": "cache/ccel.org/npnf211.txt:561-720",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6370-6584",
-      "images": "sulpiciiseveril00halmgoog:125-128"
+      "images": "sulpiciiseveril00halmgoog:0125-0128"
     },
     {
       "id": "chapter-08-11",
       "spec": "8-11",
       "english": "cache/ccel.org/npnf211.txt:721-888",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6548-6757",
-      "images": "sulpiciiseveril00halmgoog:128-131"
+      "images": "sulpiciiseveril00halmgoog:0128-0131"
     },
     {
       "id": "chapter-12-15",
       "spec": "12-15",
       "english": "cache/ccel.org/npnf211.txt:889-1050",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6730-6981",
-      "images": "sulpiciiseveril00halmgoog:131-135"
+      "images": "sulpiciiseveril00halmgoog:0131-0135"
     },
     {
       "id": "chapter-16-19",
       "spec": "16-19",
       "english": "cache/ccel.org/npnf211.txt:1051-1209",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:6948-7155",
-      "images": "sulpiciiseveril00halmgoog:135-138"
+      "images": "sulpiciiseveril00halmgoog:0135-0138"
     },
     {
       "id": "chapter-20-22",
       "spec": "20-22",
       "english": "cache/ccel.org/npnf211.txt:1210-1361",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:7131-7389",
-      "images": "sulpiciiseveril00halmgoog:138-142"
+      "images": "sulpiciiseveril00halmgoog:0138-0142"
     },
     {
       "id": "chapter-23-24",
       "spec": "23-24",
       "english": "cache/ccel.org/npnf211.txt:1362-1471",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:7344-7511",
-      "images": "sulpiciiseveril00halmgoog:142-144"
+      "images": "sulpiciiseveril00halmgoog:0142-0144"
     },
     {
       "id": "chapter-25-27",
       "spec": "25-27",
       "english": "cache/ccel.org/npnf211.txt:1472-1617",
       "print": "cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt:7478-7665",
-      "images": "sulpiciiseveril00halmgoog:144-147"
+      "images": "sulpiciiseveril00halmgoog:0144-0147"
     }
   ]
 }
