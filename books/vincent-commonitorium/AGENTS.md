@@ -114,7 +114,7 @@
 | fides（人やその主張への。17.3） | 信用。「信仰」としない |
 | commonitorium | 備忘録（書名も本文も） |
 | recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
-| evangelizare / adnuntiare / praedicare | 宣べ伝える／告げ知らせる／宣べる。著者は同じことに使い、24 章と 33 章ではガラテヤ一・九 を adnuntiaverit で引く |
+| evangelizare / adnuntiare / praedicare | 宣べ伝える／告げ知らせる／宣べる。著者は初めの二つを同じことに使い、24 章と 33 章ではガラテヤ一・九 を adnuntiaverit で引く |
 | accipere / semel（信仰について） | 受ける（ガラテヤ一・九 の accepistis も。口語訳の「受けいれた」は使わない）／一度。semel の付く受け身は「一度伝えられ、受けられた」と完了の形にし、「〜てきた」としない（21.1） |
 | cauta・sancta（cavere、sancire の受け身。9 章） | 定められた |
 | damnare | 退ける（教えや誤りを）。人についての裁きは「有罪とする」 |

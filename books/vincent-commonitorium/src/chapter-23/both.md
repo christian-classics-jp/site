@@ -27,7 +27,7 @@
 23:9 たとえば、わたしたちの先人たちは、古い時代に、教会のこの麦畑に、信仰という麦の種をまきました。わたしたちは、その人々の子孫です。そのわたしたちが、本物の麦の真理の代わりに、すり替えられた毒麦の誤りを摘み取るとします。それは、まったく不当で、筋の通らないことです。
 // マタイ一三・二四〜二五 を踏まえる。22:3 では人の子が種をまくが、ここでは先人たちがまく。
 23.10 Quin potius hoc rectum et consequens est, ut — primis atque extremis sibimet non discrepantibus — de incrementis triticeae institutionis triticei quoque dogmatis frugem demetamus, ut, cum aliquid ex illis seminum primordiis accessu temporis evolvatur, et nunc laetetur et excolatur, nihil tamen de germinis proprietate mutetur: addatur licet species forma distinctio, eadem tamen cuiusque generis natura permaneat.
-23:10 むしろ、正しく、筋の通ったことは、こうです。初めと終わりが互いに食い違わず、麦の教えが育ったところから、同じく麦である教理の実を刈り取ることです。種のあの初めから、時の歩みとともに開き出るものが、今は茂り、手入れされても、芽の固有の性質は何も変わらないようにするためです。姿、形、細やかな区別は加わっても、それぞれの種類の本性は、同じままでなければなりません。
+23:10 むしろ、正しく、筋の通ったことは、こうです。初めと終わりが互いに食い違わず、麦の教えが育ったところから、同じく麦である教理の実を刈り取ることです。種のあの初めから、時とともに開き出るものが、今は茂り、手入れされても、芽の固有の性質は何も変わらないようにするためです。姿、形、細やかな区別は加わっても、それぞれの種類の本性は、同じままでなければなりません。
 // institutio は「教え」。21:1 の「地上の制度」と同じ語だが、ここは麦にたとえた教えのこと。laetetur は作物が茂ること。
 // distinctio は、細かい仕上げではっきり分かれること。23:13 とそろえる。16:3 の三位一体の「区別」と同じ語。
 23.11 Absit etenim, ut rosea illa catholici sensus plantaria in carduos spinasque vertantur. Absit, inquam, ut in isto spiritali paradiso de cinnamomi et balsami surculis lolium repente atque aconita proveniant.
