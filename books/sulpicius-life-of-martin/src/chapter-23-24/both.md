@@ -36,22 +36,22 @@
 24.1 Animaduersum est tamen, eodem fere tempore fuisse in Hispania iuuenem, qui cum sibi multis signis auctoritatem parauisset, eo usque elatus est, ut se Heliam profiteretur.
 24:1 もっとも、ほぼ同じころ、ヒスパニアに一人の若者がいたことが知られています。彼は多くのしるしによって権威を得ると、高ぶって、自分はエリヤだと名乗るまでになりました。
 24.2 quod cum plerique temere credidissent, addidit ut se Christum esse diceret: in quo etiam adeo inlusit, ut eum quidam episcopus Rufus nomine ut Deum adoraret: propter quod eum postea ab episcopatu deiectum uidimus.
-24:2 多くの者が軽はずみにこれを信じると、彼はさらに、自分はキリストだとまで言いました。この点でも、彼は人々をすっかり欺きました。ルフスという名のある監督が、彼を神として拝んだほどです。そのためにルフスが後に監督の職から退けられたのを、わたしは見ました。
+24:2 多くの者が軽はずみにこれを信じると、彼はさらに、自分はキリストだとまで言いました。この点でも、彼は人々をすっかり欺きました。ルフスという名の一人の監督が、彼を神として拝んだほどです。そのためにルフスが後に監督の職から退けられたのを、わたしは見ました。
 // 「わたしは見ました」は uidimus（複数）。「神として」（Deum）を「主として」（Dominum）と読む写本もある。同じ著者の『年代記』2 巻 50 章にもルフスという監督が出るが、同じ人かは分からない。
 24.3 plerique etiam ex fratribus nobis rettulerunt, eodem tempore in Oriente quendam extitisse, qui se Iohannen esse iactitauerit. ex quo conicere possumus, istius modi pseudoprofetis existentibus, Antichristi aduentum imminere, qui iam in istis mysterium iniquitatis operatur.
-24:3 また、兄弟たちの多くの者が、わたしにこう伝えました。同じころ、東方にもある者が現れ、自分はヨハネだとしきりに言い立てた、というのです。このようなにせ預言者たちが現れていることから、反キリストの到来は間近だと、わたしたちは推し量ることができます。反キリストは、すでにこの者たちのうちで、不法の秘密の力を働かせているのです。
+24:3 また、兄弟たちの多くの者が、わたしにこう伝えました。同じころ、東方にも、ある者が現れ、自分はヨハネだとしきりに言い立てた、というのです。このようなにせ預言者たちが現れていることから、反キリストの到来は間近だと、わたしたちは推し量ることができます。反キリストは、すでにこの者たちのうちで、不法の秘密の力を働かせているのです。
 // 終わりの文は、第二テサロニケ二・七「不法の秘密の力が、すでに働いているのである」の言い換えで、主語を反キリストに替えている。底本は箇所を示さない。ヨハネが洗礼者か使徒かは、原文も言わない。
 24.4 Non praetereundum autem uidetur, quanta Martinum sub isdem diebus diabolus arte temptauerit. quodam enim die praemissa prece et circumiectus ipse luce purpurea, quo facilius claritate adsumpti fulgoris inluderet, ueste etiam regia indutus, diademate ex gemmis auroque redimitus, calceis auro inlitis, sereno ore, laeta facie, ut nihil minus quam diabolus putaretur, oranti in cellula adstitit.
-24:4 さて、その同じころ、悪魔がどれほどの手口でマルティヌスを試みたかは、言わずに済ませてはならないと思います。というのも、ある日、先に祈りがささげられた後、悪魔が、庵で祈っているマルティヌスのそばに立ったからです。悪魔は紫の光に包まれていました。身にまとった輝きの明るさで、いっそうたやすく欺くためです。さらに王の衣を着て、宝石と金の冠をいただき、金を施した靴を履いていました。顔つきは穏やかで、表情は喜ばしく、悪魔だとはとても思えませんでした。
+24:4 さて、その同じころ、悪魔がどれほどの手口でマルティヌスを試みたかは、言わずに済ませてはならないと思います。というのも、ある日、先に祈りがささげられた後、悪魔が、庵で祈っているマルティヌスのそばに立ったからです。悪魔は紫の光に包まれていました。身にまとった輝きの明るさで、いっそうたやすく欺くためです。さらに王の衣を着て、宝石と金の冠をいただき、金を施した靴を履いていました。顔つきは穏やかで、表情は喜びに満ち、悪魔だとはとても思えませんでした。
 // 「先に祈りがささげられた後」（praemissa prece）は、だれの祈りか言わない。悪魔が信心深く装って祈ったとも、マルティヌスの祈りとも取れる。「自分の前に（光を）送り出し」（praemissa prae se）と読む本もある。「王の衣」は uestis regia で、紫と冠はローマの皇帝の装い。
 24.5 cumque Martinus primo aspectu eius fuisset hebetatus, diu multum silentium ambo tenuerunt. tum prior diabolus: ‘agnosce’ inquit, ‘Martine, quem cernis: Christus ego sum: descensurus ad terram prius me manifestare tibi uolui’.
-24:5 マルティヌスは、その姿を一目見て、初めは目がくらみました。長いあいだ、どちらも深く黙っていました。それから、悪魔が先に言いました。「マルティヌスよ、あなたが見ている者がだれか、認めなさい。わたしはキリストだ。わたしは地に降ろうとしているが、その前に、まずあなたに自分を現したいと思ったのだ」
+24:5 マルティヌスは、その姿を一目見て、目がくらみました。長いあいだ、どちらも深く黙っていました。それから、悪魔が先に言いました。「マルティヌスよ、あなたが見ている者がだれか、認めなさい。わたしはキリストだ。わたしは地に降ろうとしているが、その前に、まずあなたに自分を現したいと思ったのだ」
 // 「地に降ろうとしている」は、世の終わりにキリストが再び来ることを言う。
 24.6 ad haec cum Martinus taceret nec quidquam responsi referret, iterare ausus est diabolus professionis audaciam: ‘Martine, quid dubitas credere, cum uideas? Christus ego sum’.
 24:6 これにマルティヌスが黙ったまま、何も答えないでいると、悪魔はずうずうしくも、その厚かましい名乗りを繰り返しました。「マルティヌスよ、見ているのに、なぜ信じるのをためらうのか。わたしはキリストだ」
 // 「なぜ信じるのをためらうのか」を、「なぜためらうのか。信じなさい」と読む写本もある。
 24.7 tum ille, reuelante sibi spiritu, ut intellegeret diabolum esse, non Dominum, ‘non se’ inquit ‘Iesus Dominus purpuratum nec diademate renidentem uenturum esse praedixit: ego Christum nisi in eo habitu formaque, qua passus est, nisi crucis stigmata praeferentem uenisse non credam’.
-24:7 そのとき彼は、聖霊がお示しになったので、それが主ではなく悪魔だと悟り、言いました。「主イエスは、紫の衣をまとい、冠を輝かせて来るとは、予告なさらなかった。わたしは、苦しみをお受けになったときのお姿と形でなければ、キリストがおいでになったとは信じない。十字架の傷あとを見せておられるのでなければ、信じない」
+24:7 そのときマルティヌスは、聖霊がお示しになったので、それが主ではなく悪魔だと悟り、言いました。「主イエスは、紫の衣をまとい、冠を輝かせて来るとは、予告なさらなかった。わたしは、苦しみをお受けになったときのお姿と形でなければ、キリストがおいでになったとは信じない。十字架の傷あとを見せておられるのでなければ、信じない」
 // 「聖霊」は、原文では「霊」（spiritu）だけ。「輝かせて」（renidentem）は底本の推定の読みで、写本はどれも renitentem。「〜でなければ…信じない」は、ヨハネ二〇・二五 のトマスの言葉と組み立てが似る。
 24.8 ad hanc ille uocem statim ut fumus euanuit et cellulam tanto foetore conpleuit, ut indubia indicia relinqueret diabolum se fuisse. hoc itaque gestum, ut supra rettuli, ex ipsius Martini ore cognoui, ne quis forte existimet fabulosum.
-24:8 この言葉を聞くと、悪魔はたちまち煙のように消えうせました。庵はひどい悪臭で満たされ、それが、悪魔だったことの疑いようのない証拠として残りました。上に述べたとおりのこの出来事を、わたしはマルティヌス自身の口から聞いて知りました。だれかが作り話だと思うといけないので、言っておきます。
+24:8 この言葉を聞くと、悪魔はたちまち煙のように消えうせました。庵はひどい悪臭で満たされ、それが、悪魔だったことの疑いようのない証拠として残りました。さて、上に述べたとおりのこの出来事を、わたしはマルティヌス自身の口から聞いて知りました。だれかが作り話だと思うといけないので、言っておきます。
