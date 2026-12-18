@@ -16,11 +16,15 @@
   - 校注は、使った刊本から分かる異読を漏れなく挙げる方針（綴りの違いと誤植を除く。序 p. XIII、l. 750〜754）。R¹・R²・C・K は、Baluze の注から分かる分だけ。
 - 底本の索引（Register）：巻末の語の索引。編者の語の取り方が分かる。1〜3 章にかかわる項目は OCR の l. 4480〜6635 の間にある（indicere は l. 5534、Lex は l. 5650、sancti は l. 6304）。
 - Migne：PL 50（1846）。本文は col. 637 から（OCR l. 53408〜）。前に載る Galland の序（Migne が再録したもの）は、Baluze の 1684 年の版を使ったと言う（l. 52740〜52744）が、校注から推す b³ と食い違うところがある（3.3 の concilii）。底本の編者は、新しい版はほとんどが b³ を写そうとしたもので、Galland の版でも誤りがないわけではなく、Migne の本文は比較的信頼できるとする（序 p. XII、l. 704〜713）。b³ の実物は見ていない。注に Baluze の注（Bal.）を含む。
-- Oxford 1851：`vincentiilirine00vincgoog`。この OCR とスキャンは、p. 1 の後が p. 6〜9、その次が p. 24 で、間の本文（1.1 の終わり〜1.6 の初めと、3 章〜6 章の終わり近く）がない。1.1 の初め、1.6〜1.7、2 章には使える。欠けた部分については何の証拠にもならない。
-- NPNF：C. A. Heurtley の英訳（`cache/ccel.org/npnf211.txt`）。1〜3 章は l. 11337〜11514、4〜5 章は l. 11515〜11735。
+- Oxford 1851：`vincentiilirine00vincgoog`。この OCR とスキャンは、p. 1 の後が p. 6〜9、その次が p. 24 で、間の本文（1.1 の終わり〜1.6 の初めと、3 章〜6 章の終わり近く）がない。1.1 の初め、1.6〜1.7、2 章には使える。欠けた部分については何の証拠にもならない。p. 24 は 6.10 の途中から（OCR l. 489〜）。
+- NPNF：C. A. Heurtley の英訳（`cache/ccel.org/npnf211.txt`）。1〜3 章は l. 11337〜11514、4〜5 章は l. 11515〜11735、6〜7 章は l. 11736〜11940。
 - PL 16：アンブロシウス『信仰について』の本文と注（Migne、1880 年刷。`cache/archive.org/patrologiaecur16mign/`）。5 章の引用元は 2 巻 16 章 141 節（col. 613）と 3 巻 15 章 128 節（col. 639〜640）。OCR は崩れるので、`pages/310_…`、`311_…`、`324_full.jpg` の画像で読む。
 - 『年代記』：スルピキウス・セウェルス『年代記』（Halm 編、CSEL 1。`sulpiciiseveril00halmgoog`）。リミニの会議は 2 巻 41〜45 章（l. 5376〜5640）。
-- 『ルキフェル派駁論』：ヒエロニムスの書の英訳（NPNF 第 2 集第 6 巻。`cache/ccel.org/npnf206.txt`）。リミニの会議は 18〜19 章（l. 36705〜36815）。
+- 『ルキフェル派駁論』：ヒエロニムスの書の英訳（NPNF 第 2 集第 6 巻。`cache/ccel.org/npnf206.txt`）。リミニの会議は 18〜19 章（l. 36705〜36815）、キプリアヌスの会議のその後は 23 章（l. 36965〜36971）。
+- CSEL 3.2：キプリアヌスの手紙（Hartel 編。`corpusscriptor203cypruoft`）。6 章のステファヌスの言葉は手紙 74, 1（p. 799、OCR l. 39040〜）、アグリッピヌスは手紙 71, 4（l. 37580〜）と 73, 3（l. 37906〜）。手紙の番号はこの版のもの。
+- CSEL 3.1：同じ全集の前の巻（`sthascicaecilic00hartgoog`）。256 年のカルタゴの会議の議事録（Sententiae episcoporum）は l. 19863〜21127。
+- ANF 5：キプリアヌスの手紙などの英訳（`cache/ccel.org/anf05.txt`）。手紙の番号は CSEL より一つ小さい（手紙 74 はここでは 73）。フィルミリアノスの手紙（CSEL の 75）は l. 39214〜。
+- エウセビオス『教会史』：英訳（NPNF 第 2 集第 1 巻。`cache/ccel.org/npnf201.txt`）。洗礼の論争は 7 巻 2〜9 章（l. 37050 ごろ〜）。
 - ウルガタ：Clementine 版の電子テキスト（`cache/raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml`。全文が 1 行目に入っているので、章と節で引く）。
 - Swete I・II：七十人訳の OCR（`cache/archive.org/oldtestamentingr01swetuoft/`、`oldtestamentingr02swetuoft/`）。
 - L&S：Lewis & Short、A Latin Dictionary（1879）の電子テキスト（`cache/raw.githubusercontent.com/PerseusDL/lexica/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml`）。「l.」はこのファイルの行番号。語義の事実だけを使う。
