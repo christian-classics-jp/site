@@ -23,7 +23,7 @@ node tools/split-units.js <章.txt> books/vincent-commonitorium/research/juliche
 | chapter-01-03 | 1〜3 章 | [x] |
 | chapter-04-05 | 4〜5 章 | [x] |
 | chapter-06-07 | 6〜7 章 | [x] |
-| chapter-08-10 | 8〜10 章 | [ ] |
+| chapter-08-10 | 8〜10 章 | [x] |
 | chapter-11-12 | 11〜12 章 | [ ] |
 | chapter-13-14 | 13〜14 章 | [ ] |
 | chapter-15-16 | 15〜16 章 | [ ] |
