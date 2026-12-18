@@ -2,6 +2,7 @@
 
 5.1 Exinde relicta militia sanctum Hilarium Pictauae episcopum ciuitatis, cuius tunc in Dei rebus spectata et cognita fides habebatur, expetiit et aliquamdiu apud eum commoratus est.
 5:1 それから彼は軍務を離れ、ポワティエの町の監督、聖なるヒラリウスを訪ねて行きました。そのころ、神のことがらにおけるヒラリウスの信仰は、確かめられ、よく知られていたのです。彼はしばらくのあいだ、そのもとにとどまりました。
+// ポワティエは Pictaua。
 5.2 temptauit autem idem Hilarius inposito diaconatus officio sibi eum artius inplicare et ministerio uincire diuino. sed cum saepissime restitisset, indignum se esse uociferans, intellexit uir altioris ingenii, uno eum modo posse constringi, si id ei officii imponeret, in quo quidam locus iniuriae uideretur: itaque exorcistam eum esse praecepit. quam ille ordinationem, ne despexisse tamquam humiliorem uideretur, non repudiauit.
 5:2 このヒラリウスは、執事の職を負わせることで、彼をもっと固く自分に縛り、神に仕える務めにつなごうとしました。しかし彼は、自分はふさわしくないと叫んで、何度も何度もこばみました。すると、人よりすぐれた知恵を持つヒラリウスは、彼を引き止める方法は一つしかないと悟りました。どこか軽んじられたように見える職を、彼に負わせることです。そこで、悪霊を追い出す務めの者になるように命じました。マルティヌスは、この任命を退けませんでした。低い職だからと見下したように思われないためです。
 // 悪霊を追い出す務めの者は exorcista。執事より低い教会の職。執事の職は、負わせようとしただけで、マルティヌスは受けていない。
@@ -19,6 +20,7 @@
 
 6.1 Igitur Martinus inde progressus cum Mediolanum praeterisset, diabolus in itinere, humana specie adsumpta, se ei obuium tulit, quo tenderet quaerens. cumque id a Martino responsi accepisset, se quo Dominus uocaret intendere, ait ad eum:
 6:1 さて、マルティヌスはそこから進み、ミラノを過ぎました。すると道の途中で、悪魔が人の姿をとって彼の前に現れ、どこへ向かうのかと尋ねました。主がお呼びになるところへ向かっているという答えをマルティヌスから聞くと、悪魔は彼に言いました。
+// ミラノは Mediolanum。
 6.2 quocumque ieris uel quaecumque temptaueris, diabolus tibi aduersabitur. tunc ei prophetica uoce respondens, Dominus mihi, inquit, adiutor est: non timebo, quid faciat mihi homo. statimque de conspectu eius inimicus euanuit.
 6:2 「おまえがどこへ行っても、何を試みても、悪魔がおまえに逆らうだろう」。そこで彼は、預言者の言葉で悪魔に答えました。『主がわたしに味方されるので、恐れることはない。人はわたしに何をなし得ようか』（詩篇一一八・六）。すると敵は、たちまち彼の目の前から消え去りました。
 // 底本は隔字体にせず、箇所も示さないが、ウルガタの詩篇一一七・六（口語訳の一一八・六）とほぼ同じ文なので、引用とした。「味方される」は、ラテン語では adiutor est「助け手である」。ヘブル一三・六 も同じ句を引く。
