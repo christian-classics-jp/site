@@ -51,6 +51,7 @@ PG（Migne のギリシア教父全集）を底本にする本の共通の注意
 - 底本：C. Halm 編、Sulpicii Severi libri qui supersunt（CSEL 1、Wien, 1866）。archive.org `sulpiciiseveril00halmgoog`。OCR は `cache/archive.org/sulpiciiseveril00halmgoog/sulpiciiseveril00halmgoog_djvu.txt`（c7acde4662f601c8）。題は l. 6037（VITA SANCTI MARTINI）。献呈の手紙と 27 章。訳すのは『マルティヌス伝』だけで、手紙と『対話』は含めない。
 - 英訳：NPNF 2-11「On the Life of St. Martin」（`cache/ccel.org/npnf211.txt` の l. 212 から）。
 - 揃える本：athanasius-life-of-antony（スルピキウスはアントニオス伝を手本にした。悪霊・奇跡・修道の訳語を引き継ぐ）。
+- 9 ページ（章の途中では切らない）。編者 Halm は 1809〜1882 年（archive.org の書誌）。底本に節の番号があるので、節は底本の番号どおりに切る（split-units は使わない）。献呈の手紙はこの訳の 0 章。画像は archive.org の `page/nN_w1600.jpg` で N＝印刷ページ＋10（n119＝p. 109。幅 810 px なので拡大して読む）。底本テキスト（`research/halm-1866.txt`）は、本を始めたときに最初のページ（0〜1 章）の全部を起こした。次のページからは、各ページのセッションが page-context を作る前に、そのページの章を画像から起こして足す（本の AGENTS.md の「底本の扱い」）。OCR の章の書き出しの行は本の `research/sources.md` にある。
 
 ## vincent-commonitorium　レランスのウィンケンティウス『備忘録』（ラテン語）
 

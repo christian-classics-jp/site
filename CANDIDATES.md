@@ -39,7 +39,7 @@
 | キプリアヌス小品集 II（『死を免れぬことについて』『デメトリアヌスへ』『善行と施しについて』『忍耐の益について』『ねたみと嫉妬について』『処女の身なりについて』） | ラテン語 | Hartel 編（CSEL 3.1、1868。`sthascicaecilic00hartgoog`、cache にある）。題は OCR の l. 13794、16171、17164、18257、19177、8998 | ANF 5（l. 46680、45596、47359、48156、48876、42841） | 既訳の小品集の続き。『忍耐の益について』はテルトゥリアヌス『忍耐について』を下敷きにする |
 | テルトゥリアヌス小品集 II（『魂の証言について』『スカプラへ』『忍耐について』『悔い改めについて』） | ラテン語 | Oehler 編 I（1853。`quintiseptimiifl0001fanc`、cache にある）。柱の見出しは OCR の l. 49619、65357、71590、78381 ごろから | ANF 3（l. 15845、8665、69862、65143） | 既訳の小品集と同じ底本の巻。キプリアヌス小品集 II の前に訳すと訳語を引き継げる |
 | ノウァティアヌス『三位一体について』 | ラテン語 | Fausset 編（Cambridge, 1909。archive.org `novatianiromanae00novauoft`）。本文は OCR の l. 2541 から | ANF 5（l. 61065） | 編者の没年未確認 |
-| スルピキウス・セウェルス『マルティヌス伝』 | ラテン語 | Halm 編（CSEL 1、1866。archive.org `sulpiciiseveril00halmgoog`）。OCR の l. 6037 から | NPNF 2-11（l. 212） | 編者 Halm の没年は書誌になく未確認。西方の最初の聖人伝の一つ |
+| スルピキウス・セウェルス『マルティヌス伝』 | ラテン語 | Halm 編（CSEL 1、1866。archive.org `sulpiciiseveril00halmgoog`）。OCR の l. 6037 から | NPNF 2-11（l. 212） | 翻訳中（`books/sulpicius-life-of-martin/`） |
 | レランスのウィンケンティウス『備忘録』 | ラテン語 | Jülicher 編（Freiburg, 1895。archive.org `vincenzvonlerin00jlgoog`。編者は 1938 年没）。本文は OCR の l. 794 から | NPNF 2-11（l. 11036） | Moxon 編（Cambridge, 1915。`commonitoriumofv00vinc`）は編者の没年未確認なので使わない。「どこでも、いつも、すべての人に信じられてきたこと」の出典 |
 | アレクサンドリアのディオニュシオスの手紙 | ギリシア語 | Feltoe 編（Cambridge, 1904。archive.org `lettersandother00diongoog`） | ANF 6（l. 7067） | 編者 Feltoe の没年未確認。エウセビオスに引かれた手紙が中心で、断片が多い |
 | パトリキウス『告白』 | ラテン語 | White 編（1918。archive.org `librisanctipatr00patr`）。本文は OCR の l. 178 から。編者 White は 1936 年没 | 確かめていない | 保留。権利の切れた英訳を確かめるまで |
@@ -67,7 +67,6 @@ PG の 2 冊は、前は「OCR が崩れていて別の底本が要る」とし�
 | NPNF 2-7 | `cache/ccel.org/npnf207.txt` | 56d84cfa94dee313 |
 | NPNF 2-11 | `cache/ccel.org/npnf211.txt` | 8b1206d4e7488c65 |
 | Feltoe『ディオニュシオスの手紙』の OCR | `cache/archive.org/lettersandother00diongoog/…_djvu.txt` | f9d11760f02965cd |
-| Halm、CSEL 1 の OCR | `cache/archive.org/sulpiciiseveril00halmgoog/…_djvu.txt` | c7acde4662f601c8 |
 | Moxon『備忘録』の OCR | `cache/archive.org/commonitoriumofv00vinc/…_djvu.txt` | 92278c11b0281ad9 |
 | White『パトリキウスの書』の OCR | `cache/archive.org/librisanctipatr00patr/…_djvu.txt` | 146273e01b7b7fd6 |
 | Fausset『三位一体について』の OCR | `cache/archive.org/novatianiromanae00novauoft/…_djvu.txt` | 1755326f9199f246 |
