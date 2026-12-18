@@ -68,7 +68,7 @@
 | catholicum（2 章の、名詞として） | 公同のもの |
 | catholici / Christianus catholicus | 公同の信仰に立つ人々／公同の信仰に立つキリスト者 |
 | universitas / universalis・universaliter | 普遍性／普遍の・普遍的に（concilium universale は「公会議」。3.3 の universalis concilii decreta は「公会議の決定」）。部分（pars、portio）と対になって教会の全体を言うとき（5 章の non partis alicuius sed universitatis、27 章の universitatis integritatem）は「全体」 |
-| antiquitas / vetustas / antiquitus | 古さ／古さ（2 語を区別しない。同じ文に並ぶときは vetustas を「古くからのもの」）。時代を言うとき（3 章の in ipsa vetustate）は「古い時代」／古くから |
+| antiquitas / vetustas / antiquitus | 古さ／古さ（2 語を区別しない。同じ文に並ぶときは vetustas を「古くからのもの」）。時代を言うとき（2.5、3.3 の in ipsa vetustate）は「その古い時代そのもの」／古くから |
 | consensio / consensus | 合意（教父たちの一致した見解。unitas の「一致」と分ける） |
 | unitas | 一致（教会の）／一つであること（三位一体とキリストのペルソナの。13〜16 章） |
 | novitas / novitates / novus・novellus・novitius | 新しさ／新しいもの、新しい教え（文脈で）／新しい。antiquitas の「古さ」と必ず対になるように訳し、「革新」「新奇」としない |
@@ -80,7 +80,7 @@
 | canon（scripturarum、divinus） | 正典 |
 | scriptura / eloquia divina・oracula | 聖書／神のみことば |
 | regula / regula fidei / norma / linea | 基準／信仰の基準（『異端反駁』の regula veritatis「真理の基準」とそろえる）／規範／線（2.3 の interpretationis linea は「解釈の線」） |
-| dogma / doctrina / disciplina | 教理／教え／教え（『護教論』。しつけや規律を言うところは「規律」） |
+| dogma / doctrina / disciplina | 教理／教え。人の資質を言うとき（2.1 の sanctitate et doctrina praestantibus viris）は「学識」／教え（『護教論』。しつけや規律を言うところは「規律」） |
 | sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」 |
 | sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で）／理解（教会の） |
 | interpretari / exponere | 解釈する／説き明かす。2.3 の propheticae et apostolicae interpretationis は「預言者と使徒の書の解釈」（預言者や使徒がする解釈ではない。29 章の scripturae caelestis intelligentia が言い換え） |
@@ -94,7 +94,7 @@
 | magister / magisterium / doctor / tractator | 教師／教師の務め、教え（文脈で）／教師、教える者（magister と並ぶとき）／説き明かす者（28 章） |
 | magistri probabiles（3.4、29 章） | 認められた教師（「確からしい」ではない） |
 | confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者 |
-| monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
+| monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）（1.3 の habitaculum は「居所」）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
 | religio / pietas / impietas | 敬虔、信心（文脈で。1.4 の portus religionis は「信仰生活の港」）／敬虔／不敬虔 |
 | commonitorium | 備忘録（書名も本文も） |
 | recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
@@ -120,7 +120,8 @@
 
 ## 文型の訳し方
 
-- 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。
+- 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。目的の「ため」は、分詞でなく ut 節の主動詞に付ける（1.4 の placantes … vitare possimus は「避けられるようになるため」）。関係節の videant、cognoverit など、認める側の動詞は「見える」「分かる」と出し、関係節を理由の文に変えない（1.7、3.4）。
+- omnes は、基準の文（2.4）では「すべての人」。祭司や教師など、限った人々を受けるとき（2.5、3.4、28〜29 章）は「その全員」「すべての祭司と教師」とし、だれの全員かを示す。
 - enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」。
 - scilicet、videlicet、id est の言い換えは「すなわち」「つまり」で受け、落とさない。このことばの説明で論が進む（8 章、10 章、22 章、24 章）。
 - quasi、velut、quidam（quaedam … tentatio、quasi generali）の和らげは、「いわば」「〜のような」で出す。比喩が重なるときは一度でよい。
