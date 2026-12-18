@@ -1,0 +1,164 @@
+# レランスのウィンケンティウス『備忘録』の決まり
+
+レランスの修道の住まいの長老ウィンケンティウスが、ペレグリヌスの名で、エペソ公会議（431 年）の三年ほど後、434 年ごろに書いた書。ラテン語。公同の信仰の真理を異端の偽りから見分ける方法を、聖書と教会の伝承の二つに求め、「どこでも、いつも、すべての人によって信じられてきたこと」という基準を立てる。執筆の理由と基準（1〜3 章）、ドナトゥス派とアレイオス派、再洗礼の論争の例（4〜7 章）、ガラテヤ人への手紙と申命記による論（8〜10 章）、ネストリオス・フォティノス・アポリナリオス（11〜12 章）、三位一体と受肉についての脱線（13〜16 章）、オリゲネスとテルトゥリアヌス（17〜19 章）、ゆだねられたものと信仰の進歩（20〜24 章）、異端の者たちの聖書の使い方（25〜27 章）、教父たちの合意（28 章）。第二の備忘録は失われ、二冊の要約だけが残る（29〜33 章）。
+
+次の本の決まりを、同じ語を同じ意味で使うかぎり引き継ぐ。ここには、この本で違うところと、この本に固有の決まりだけを書く。食い違うときはこのファイルを優先する。
+
+- 異端・伝承・基準の語彙：『異端反駁』（`books/irenaeus-against-heresies/AGENTS.md`）。
+- 論争のラテン語の文体、言い分の型、底本の起こし方の型：『テルトゥリアヌス小品集』（`books/tertullian-treatises/AGENTS.md`）と『護教論』（`books/tertullian-apology/AGENTS.md`）。
+- 教会の一致と分裂の語彙：『キプリアヌス小品集』（`books/cyprian-treatises/AGENTS.md`）。
+- 三位一体の語彙と東方の人名：『神学講話』（`books/gregory-nazianzen-theological-orations/AGENTS.md`）。
+- 監督・修道の語彙：『マルティヌス伝』（`books/sulpicius-life-of-martin/AGENTS.md`）。
+
+訳語表と名前の表は、本を始めたときに底本の OCR を通読して決めた既定。訳したページで合わなければ、理由を添えてここを直す。
+
+## 節の形
+
+- 章（1〜33）の番号は、底本（Jülicher 1895）のローマ数字に従う。Baluze の 1684 年の版の章割りで、英訳（NPNF）の章の番号も同じ。
+- 節の番号はこの訳で付けたもので、底本にも英訳にもない。章の本文を `node tools/split-units.js` で、文の切れ目で 25 語以上のまとまりに切って番号を付ける。手で切り直さない。
+- 底本の丸括弧の数字 (1)〜(43) は、16 世紀の版の別の章割り。章の途中にも出るので、底本テキストにも訳にも入れない。英訳の角括弧の数字 [1.]〜[87.] は英訳だけのもの。どちらもこの訳の節の番号とは合わないので、レビューで英訳と照らすときは、章と文の内容で照らす。
+- 底本テキストは `research/julicher-1895.txt`。1 行 1 節で `<章>.<節> <本文>`（`2.5`）。
+- 底本の 1 節ごとに、ラテン語の行、続けて訳の行を置く。訳の行は `2:5 ` のように章と節の番号で始める。
+- 章の中では空行を入れない。章と章のあいだに空行を一つ入れる。
+- 見出しは `# 1〜3 章　…` の形（章の範囲、中身）。英訳が各章に付ける題は底本にないので、見出しの参考にしない。
+- 28 章の後、29 章の前に小型大文字で刷られた一文（p. 46 の 11〜14 行。Secundum commonitorium interlapsum est; neque ex eo amplius quidquam quam postrema particula remansit, id est sola recapitulatio, quae et subiecta est.）は、編者の序（p. IV）によれば写字生の付けた注記で、著者の文ではない。第二の備忘録が失われたことは読者に要るので、`29.0` の節として訳す。chapter-29-31 のページで、29〜31 章を split-units で足した後、`29.1` の行の前に `29.0 …` の行を普通の大文字・小文字で加える。著者の文でないことを訳注で示す。
+- 底本の題（INCIPIT TRACTATUS PEREGRINI PRO CATHOLICAE FIDEI ANTIQUITATE ET UNIVERSITATE ADVERSUS PROFANAS OMNIUM HAERETICORUM NOVITATES）と結び（EXPLICIT TRACTATUS PEREGRINI CONTRA HAERETICOS）は、同じく写字生の手によるもので、底本テキストに入れない。書名は README から出る。
+- ページの割り（`research/pages.json`）は、OCR の章ごとの語数（計 12,700 語ほど）と話の切れ目で、15 ページに分けた。章の途中では切らない。16 章の終わりの Nunc ad propositum redeamus（脱線の終わり）と、28 章と 29 章の境（第一の備忘録の終わり）はまたがない。1 ページは 490〜1,120 語ほど。
+
+## 底本の扱い
+
+- 本を始めたときに起こしたのは、最初のページの 1〜3 章の全部。最初のページのセッションは起こし足さずに page-context に進んでよい。次のページからは、各ページのセッションが page-context を作る前に、そのページの章を足す。足さないと page-context は空の抜粋を書き出す。
+- 手順：`node tools/ocr-lines.js` に `pages.json` の `print` の一つ目の範囲から本文の行だけ（柱、聖書の箇所、`Vincenz von Lerinum.` と `1*` の折丁の印、Digitized by … を除く）を渡し、`--label <章>` を付けて 1 章 1 行のファイルにする。画像を見ながら `node tools/replace.js` の短い組で直し、`node tools/split-units.js` で底本テキストに足す。
+- OCR（`vincenzvonlerin00jlgoog`）はきれいだが、行番号が語に貼りつき（omniums は omnium＋5、Adio は Ad＋10、Standern は 5＋tandem）、太い斜体の聖句をよく読み誤る（ridete は videte）。章の番号と (1) の形の番号も本文に混じるので除く。tarnen は tamen、nee は nec、eins は eius、uUa は ulla、ünde は Unde の読み誤り。
+- 直し終えたら、同じ版の別のスキャンの OCR（`commonitoriumpro00vinc`。本文は l. 971〜3161）と語の列を比べ、違いがみな OCR の読み誤りか番号の混入であることを確かめる。二つの OCR が同じ誤りをすることもある（5.31 の fundata の後の `[` は、どちらの OCR にも出るが、画像では細い縦の汚れで、括弧ではない）ので、記号は必ず画像で確かめる。どの画像をどの範囲で読んだか、OCR と違ったところは `research/sources.md` の画像の行に書き足す。
+- 画像の番号は、印刷ページ＋19（0020＝p. 1、0071＝p. 52。0020〜0024、0030、0040、0046、0050、0055、0063、0065、0071 を柱で確かめた）。IIIF（`tools/iiif-crop.js`）の番号も、`https://archive.org/download/vincenzvonlerin00jlgoog/page/nN_w1600.jpg` の N も同じ。幅 1,646 px あり、拡大しなくても句読点まで読める。`node tools/image.js crop <画像> pct:5,5,90,48` と `pct:5,48,90,48` の二つに切ると読みやすい。
+- ページの組み：上が本文（行番号は奇数ページが右、偶数ページが左）、その下に聖書などの箇所（`1 Deut. 32, 7.` のように行番号と箇所）。校注はページの下になく、巻末の pp. 53〜60（Anmerkungen zur Textkritik）にまとめて「ページ, 行」で引く。`pages.json` の `print` の二つ目の範囲が、その章にあたる校注。`commonitoriumpro00vinc` の OCR では、p. 54 の校注（5, 24〜13, 7）の番号だけが本文から離れて l. 3303〜3429 に並ぶ。l. 3233 の dilacerata monasteria（5, 24）から l. 3300 の adnuntiant（13, 7）まで、並びの順に対応する。
+- 起こすのは本文だけ。章の番号、(1)〜(43)、行番号、柱、聖書の箇所は起こさない。行末で分けられた語はつなぐ。
+- 綴り、大文字・小文字、句読点は刷られたとおり（literis、adtentione、conlatas、inlustranda、Arrius、Jovinianus、tentatio、Coronas でなく coronas）。deus、dominus は小文字、聖書を言う Lex は大文字（divinae Legis）で刷る。疑問符と感嘆符もそのまま起こす。
+- 太い斜体は、聖書などの言葉の引用と借用（1.1 の interroga patres tuos …、17 章の humana … tentatio のように、地の文に織り込んだ語も）。底本テキストには普通の字で起こす。そのままの引用は、訳では『』に入れて出典を付ける。地の文に織り込んだ借用（下の欄に cf. が付く）は『』に入れず、口語訳の語を使って訳し、箇所を `// ` メモに書く。聖書でない引用（5 章と 28 章より後の教父や教皇の言葉）も斜体で刷られるので、引用なら『』に入れ、出典は `// ` メモに書く。
+- 角括弧 [ ] は、編者が後の書き込みとみた語（14 章の saecularium [et Manichaeorum]。校注 21, 26）。底本テキストに残して訳さず、`// ` メモに書く。山括弧 < > は編者の補い（23 章の consolidet <et> firmet、28 章の publicae <ac> generalis）。底本テキストに残し、補って訳す。† は、編者が本文が壊れているとみた印（17 章の virum † aut facile deponeret。校注 27, 15 は、aut の前に同じ形の句が落ちたとみる）。底本テキストに残し、訳はそのまま読める形で行い、メモに書く。
+- 編者は写本を自分では見ず、古い刊本とその注から本文を作った（序 pp. XI〜XIII）。校注の略号：s は Sichardus の 1528 年の初版、p は Pithoeus の 1586 年の版、b は Baluze の三つの版（1663、1669、1684 年。b¹〜b³）、R¹・R²・C・K は Baluze が使った四つの写本、i は写本の根拠のない流布本の読み（多くは Costerius 1552 年）。nach は「〜に従って」、om. は「欠く」、末尾の「— ?」は編者が決めかねていること。本文は初版を基にし、後の版の読みがよいところだけ改めてある。
+- 訳は底本の読みに従い、ほかの読みが訳に関わるときだけ `// ` メモに書く。読者の理解が変わる箇所にだけ訳注を付ける。
+
+## 文体
+
+- 地の文は敬体（「〜です」「〜ます」）。著者は自分の覚えのために書くと言う（1.6）が、読まれることを見越して論を進めるので、『異端反駁』『テルトゥリアヌス小品集』と同じ文体にする。
+- 書き手は「わたし」。dicimus、diximus など書き手一人のことを言う複数も「わたし」にするか、主語を出さない。キリスト者一般を言うときは「わたしたち」。1 章の修道の暮らしを言う複数（vitantes … incolamus、condidimus）は、書き手一人のことなので「わたし」。
+- 読み手に向けた二人称は「あなた」。だれとも決めない二人称（10 章の quem tu prophetam … putes）も、読み手への語りかけなので「あなた」でよい。
+- 「ある人は言うだろう」（Dicet aliquis、Hic forsitan requirat aliquis）で導く問いや反論は、「」に入れて常体にし、「と、尋ねる人がいるかもしれません」などと受ける。答えは地の文の敬体。原文の問いと答えの速い運び（3 章、10 章、20 章の Quid, si …? Tunc …）は、問いを一つずつ立てて答える形のまま訳し、まとめない。
+- 異端の者たちの言葉（9 章のペラギウス派、21 章、26 章）は「」に入れて常体にし、自分たちは「われわれ」、相手は「おまえたち」。21 章の、ひそかに誘う言葉は箴言九章の女の誘いと重ねてあるので、その口調にそろえる。
+- 使徒の言葉を書き手がふくらませて言い直すところ（8 章、22 章、24 章）は、聖句は『』に入れ、言い直しは地の文の敬体で訳す。ただし 22 章の Custodi, inquit, propter fures … から nova まで、使徒がテモテに語り続ける形のところは、台詞として「」に入れ、常体の命令（「〜しなさい」）にし、聖句はその中で『』に入れる。inquit の挿入は「と言います」で一度受け、くり返しを減らしてよい。
+- 神、キリスト、聖霊の動作は尊敬語にする。受け身や可能と紛れる「〜られる」は避ける（「お試みになる」）。口語訳の引用の中の「試みられる」はそのままにする。異端の説を紹介するところ（12 章、15 章の一部）のキリストには尊敬語を使わない（『異端反駁』3.18 と同じ）。使徒、教父、監督、教皇には尊敬語を使わない。
+- 同じ形の句を重ねる修辞（5 章の列挙、20 章の nunc … nunc、23 章の nihil … nihil、33 章の inhaereant, adglutinentur, immoriantur）は、句の数を減らさず、短い文に分けて重ねる。接続詞なしに並ぶ名詞（universitatem antiquitatem consensionem）は「、」で並べる。
+- ラテン語どうしの語呂合わせ（literas … lituras、nove … nova）は、訳で通じなければ意味だけを訳し、`// ` メモに原語を書く。
+- 修辞疑問は「〜でしょうか」「〜ではありませんか」で終え、「？」は使わない。感嘆の文の「！」も、敬体の文の調子で足りるなら使わない。
+
+## 固定する訳
+
+2 章の基準の文は、次の形に固定する。要約（29 章）や紹介文などで引くときもこの形を使う。
+
+- quod ubique, quod semper, quod ab omnibus creditum est：**どこでも、いつも、すべての人によって信じられてきたこと**。
+- universitas／antiquitas／consensio：**普遍性、古さ、合意**（この順。編者の序〔p. VI〕は、著者がわざとこの順に並べたと言う）。下の訳語表の訳し分けを見る。
+
+## 訳語表
+
+| 原語 | 訳 |
+|---|---|
+| catholicus（ecclesia、fides、dogma など） | 公同の（公同の教会、公同の信仰）。『ポリュカルポスの殉教』『イグナティオスの手紙』と同じ。『キプリアヌス小品集』の「カトリック教会」は作品の題による訳で、ここでは引き継がない。2 章で著者は、すべてを普遍的に含むという名の意味そのものから論じるので、意味の見える訳にする |
+| catholicum（2 章の、名詞として） | 公同のもの |
+| catholici / Christianus catholicus | 公同の信仰に立つ人々／公同の信仰に立つキリスト者 |
+| universitas / universalis・universaliter | 普遍性／普遍の・普遍的に（concilium universale は「公会議」。3.3 の universalis concilii decreta は「公会議の決定」）。部分（pars、portio）と対になって教会の全体を言うとき（5 章の non partis alicuius sed universitatis、27 章の universitatis integritatem）は「全体」 |
+| antiquitas / vetustas / antiquitus | 古さ／古さ（2 語を区別しない。同じ文に並ぶときは vetustas を「古くからのもの」）。時代を言うとき（3 章の in ipsa vetustate）は「古い時代」／古くから |
+| consensio / consensus | 合意（教父たちの一致した見解。unitas の「一致」と分ける） |
+| unitas | 一致（教会の）／一つであること（三位一体とキリストのペルソナの。13〜16 章） |
+| novitas / novitates / novus・novellus・novitius | 新しさ／新しいもの、新しい教え（文脈で）／新しい。antiquitas の「古さ」と必ず対になるように訳し、「革新」「新奇」としない |
+| profanus / profanae novitates | 俗悪な（口語訳第一テモテ六・二〇 の「俗悪な」。この句をくり返し引く書なので、地の文でもそろえる）／俗悪な新しいもの。sacer、sacratus と対にされるところでは「神聖でない」を補ってよい |
+| profanas vocum novitates（第一テモテ六・二〇） | 俗悪な新しい言葉。口語訳の「俗悪なむだ話」はギリシア語の別の読みに当たり、novitates に立つ論（21 章、24 章）が通らないので言い換える。初めて引くところに `// ` メモで口語訳の文言を書き、訳注を検討する |
+| depositum / deponere | ゆだねられたもの（口語訳の「ゆだねられていること」。22 章で「何か、すなわち…」と名詞で説くので「もの」にする）／ゆだねる。1.5 の apud nos deposita も同じ |
+| traditio / tradere | 伝承（『異端反駁』と同じ。「伝統」としない）／伝える、伝え渡す |
+| lex divina・divina Lex・sacra Lex | 神の律法。旧約の律法だけでなく聖書の全体を言う（25 章で預言者や福音書まで含む）ので、2.1 に訳注を付ける。sacra Lex は「聖なる律法」 |
+| canon（scripturarum、divinus） | 正典 |
+| scriptura / eloquia divina・oracula | 聖書／神のみことば |
+| regula / regula fidei / norma / linea | 基準／信仰の基準（『異端反駁』の regula veritatis「真理の基準」とそろえる）／規範／線（2.3 の interpretationis linea は「解釈の線」） |
+| dogma / doctrina / disciplina | 教理／教え／教え（『護教論』。しつけや規律を言うところは「規律」） |
+| sententia / definitio・definita / decretum / scita | 見解／定め／決定／定め。3 章の paucorum temeritas と対になる decreta は「決定」 |
+| sensus / intelligentia（ecclesiastica） | 理解、意味（聖書の。文脈で）／理解（教会の） |
+| interpretari / exponere | 解釈する／説き明かす |
+| haeresis / haeretici / haeretica pravitas | 異端／異端の者たち（『異端反駁』と同じ）／異端のよこしまさ |
+| schisma / schismatici | 分裂（『キプリアヌス小品集』と同じ）／分裂の者たち |
+| error / fraus・fraudulentia / perfidia | 誤り／欺き／不信仰（『マルティヌス伝』と同じ） |
+| maiores / patres / sancti patres | 先祖たち、先人たち（文脈で。聖句の中は口語訳）／父たち（教会の。「教父」と補わない。教皇や使徒も入りうる）／聖なる父たち |
+| sacerdos | 祭司。この書ではおもに監督を指す（会議に集う sacerdotes、Gallorum sacerdotes）。『マルティヌス伝』と同じく「祭司」とし、初めに出るところでメモに書く |
+| episcopus / antistes / presbyter / clericus / levita | 監督／監督／長老／聖職者／レビ人（執事のこと。メモに書く） |
+| papa / apostolica sedes | 教皇（この書ではローマの監督だけに付く。6 章のステファヌス、32 章のクシストゥスとケレスティヌス。当時の papa はほかの監督にも使われた呼び名なので、初めて出るところでメモに書く）／使徒座 |
+| magister / magisterium / doctor / tractator | 教師／教師の務め、教え（文脈で）／教師、教える者（magister と並ぶとき）／説き明かす者（28 章） |
+| confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者 |
+| monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
+| religio / pietas / impietas | 敬虔、信心（文脈で。1.4 の portus religionis は「信仰生活の港」）／敬虔／不敬虔 |
+| commonitorium | 備忘録（書名も本文も） |
+| recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
+| temeritas / audacia / praesumptio / curiositas | 向こう見ず／大胆さ、厚かましさ／思い上がり／詮索 |
+| tentatio / tentare | 試み／試みる（口語訳申命記一三・三）。10〜20 章を貫く語なので「誘惑」としない。tentare が「〜しようとする」の意味のところは別 |
+| propheta aut somniator（申命記一三章） | 預言者または夢みる者（口語訳） |
+| dii alieni / errores extranei | ほかの神々（口語訳）／よその誤り。著者が alienus を extraneus と言い換えるつながりは `// ` メモに書く |
+| anathema（sit）/ anathemare | のろわるべきである（口語訳ガラテヤ一・八）／のろわれた者とする。16 章の Anathema … Photino は「フォティノスはのろわるべきである」 |
+| haereses（第一コリント一一・一九）/ probati | 異端／試された者（『キプリアヌス小品集』と同じ。口語訳の「分派」「ほんとうの者」では論が通らない） |
+| profectus / proficere / permutatio / mutare | 進歩／進歩する／変質（23 章で対にされる。「変化」ではなく、別のものになること）／変える |
+| nove … nova（22 章） | 新しい言い方で…新しいことを |
+| trinitas / unitas trinitatis | 三位一体／三位一体が一つであること |
+| persona | ペルソナ。『神学講話』の πρόσωπον と同じ。14 章で著者は、役者の演じる persona（仮面、役）と比べて論じるので、「位格」では論が通らない。役者の persona は「役（ペルソナ）」とし、14 章の初めに訳注を付ける。人一人を言う persona（10 章の excellentes personae、17 章の tanta persona）は「人」「人物」 |
+| substantia / consubstantialis / substantivus・subsistere | 実体／実体を同じくする／実体のある・実在する。『神学講話』の οὐσία は「本質」だが、14 章で見せかけ（simulatio）と対にされ（per substantiam）、substantivus、subsistere と語をつなぐので、ラテン語の書ではこの本で「実体」とする（『護教論』22.5 と同じ）。消えない中身を言う語として通す |
+| natura / proprietas | 本性／固有性（どちらも『神学講話』と同じ） |
+| divinitas・deitas / humanitas | 神性／人性 |
+| verbum（deus verbum、dei verbum） | ことば（神であることば、神のことば）。ヨハネ一章の引用だけ口語訳の「言」 |
+| theotocos / christotocos | 神の母（テオトコス）／キリストの母（クリストトコス）。12 章で初めて出るところだけ括弧の読みを付ける。「神の母」は『神学講話』と同じ |
+| confusio / conversio（神性と人性の） | 混合／転化（変わって別のものになること） |
+| mens / ratio / sensus（12 章、13 章の、人の魂の） | 知性／理性／感覚 |
+| gratia / liberum arbitrium（24 章） | 恵み／自由意志 |
+| synodus / concilium | 会議／会議。固有の名としてのエペソの会議は「エペソ公会議」、基準として言う concilium universale は「公会議」 |
+
+## 文型の訳し方
+
+- 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。
+- enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」。
+- scilicet、videlicet、id est の言い換えは「すなわち」「つまり」で受け、落とさない。このことばの説明で論が進む（8 章、10 章、22 章、24 章）。
+- quasi、velut、quidam（quaedam … tentatio、quasi generali）の和らげは、「いわば」「〜のような」で出す。比喩が重なるときは一度でよい。
+- 「〜でないか、あるいは少なくとも」（vel certe、aut certe）は断りを落とさない。2.5 の omnium vel certe paene omnium「すべての、あるいは少なくともほとんどすべての」は、基準の中身に関わる。
+- eo quod、quod＋接続法で異端の者たちの言い分を伝えるところは、「〜というのです」「〜と言います」で受け、著者の主張と分ける（12 章）。
+- 「A でなく B」（non … sed）の対句は、両側の形をそろえる。non solum … sed etiam は「〜だけでなく、〜も」。
+- 聖句のすぐ後でその語を一つずつ取り上げて説くところ（10 章、21 章、22 章、24 章、25 章、28 章）は、聖句と地の文で同じ訳語を使う。口語訳の文言ではその語が出ないときは、聖句のほうを原文に寄せて言い換え、`// ` メモに口語訳の文言を書く。
+
+## 聖書の引用
+
+- 引用はラテン語訳の形で、著者は少しずつ言い換える。口語訳の文言に当たる語がないときは、その語句を入れず、理由をメモに書く。1.1 の箴言二二・一七 は、底本は「知恵ある者の言葉にあなたの耳を傾けよ」の部分だけ。
+- 底本は詩篇をラテン語訳の番号とヘブル語の番号で並べて示す（Ps. 45 (46), 11）。節の番号も口語訳と違うことがある（口語訳では詩篇四六・一〇）。出典は口語訳の番号で示し、`// ` メモに底本の番号を書く。
+- 口語訳にない書（21 章の Sirac. 8, 17）は、底本から訳して『』に入れ、出典は `（シラ書八・一四）` の形で書く。章節の番号は七十人訳（Swete）で確かめる（『アントニオス伝』と同じ）。
+
+## 名前の表
+
+東方の人の名はギリシア語の形、西方の人の名はラテン語の形で書く。聖書にある名は口語訳の表記。
+
+| 原語 | 訳 |
+|---|---|
+| Peregrinus（1.1） | ペレグリヌス（著者の筆名。「寄留の者」の意味でもあるので訳注を付ける） |
+| Vincentius Lerinensis | レランスのウィンケンティウス（書名と紹介文） |
+| Novatianus / Sabellius / Donatus・Donatistae | ノウァティアヌス／サベリオス（『神学講話』と同じ）／ドナトゥス・ドナトゥス派 |
+| Arrius・Arriani / Eunomius / Macedonius | アレイオス・アレイオス派（既訳と同じ）／エウノミオス／マケドニオス |
+| Photinus / Apollinaris / Nestorius | フォティノス／アポリナリオス／ネストリオス |
+| Priscillianus / Jovinianus | プリスキリアヌス／ヨウィニアヌス |
+| Pelagius・Pelagiani / Caelestius / Julianus（28 章） | ペラギウス・ペラギウス派／カエレスティウス／ユリアヌス |
+| Ambrosius / Gratianus / Hilarius | アンブロシウス／グラティアヌス／ヒラリウス（『マルティヌス伝』と同じ） |
+| Agrippinus / Stephanus（6 章） / Cyprianus | アグリッピヌス／ステファヌス／キプリアヌス |
+| Origenes / Porphyrius / Philippus imperator / Alexander imperator | オリゲネス／ポルフュリオス／皇帝フィリップス／皇帝アレクサンデル |
+| Tertullianus / Montanus | テルトゥリアヌス／モンタノス |
+| Marcion / Apelles / Praxeas / Hermogenes / Gnostici | マルキオン／アペレス／プラクセアス／ヘルモゲネス／グノーシス派 |
+| Valentinus / Simon magus / Paulus Samosatenus | ウァレンティノス／魔術師シモン／サモサタのパウロス |
+| Manichaei | マニ教徒（『アントニオス伝』『神学講話』と同じ） |
+| Cyrillus / Athanasius / Theophilus / Petrus（30 章） | キュリロス／アタナシオス／テオフィロス／ペトロス（使徒ペテロと分ける） |
+| Gregorius de Nazianzo / Basilius / Gregorius Nyssenus | ナジアンゾスのグレゴリオス／バシレイオス／ニュッサのグレゴリオス |
+| Felix / Julius / Capreolus | フェリクス／ユリウス／カプレオルス |
+| Xystus / Caelestinus | クシストゥス／ケレスティヌス |
+| Bassus et Antiochus（29 章） | バッススとアンティオコス（431 年の執政官） |
+| Bellona / Furia | ベッローナ／フリア（4 章。ローマの戦の女神と復讐の女神） |
+| Cham / Noe / Moyses / Beseleel / Timotheus | ハム／ノア／モーセ／ベザレル／テモテ（口語訳） |
+| Sirmium / Pannoniae / Mediolanum / Carthago / Ephesus / Ariminum | シルミウム／パンノニア（『マルティヌス伝』と同じ）／ミラノ（同）／カルタゴ／エペソ（口語訳）／リミニ（底本は Ariminensis。メモに書く） |

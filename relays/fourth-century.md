@@ -59,3 +59,4 @@ PG（Migne のギリシア教父全集）を底本にする本の共通の注意
 - R. S. Moxon 編（Cambridge, 1915。cache に OCR あり）は編者の没年を確かめられないので使わない。
 - 英訳：NPNF 2-11「The Commonitory」（`cache/ccel.org/npnf211.txt` の l. 11036 から）。
 - 揃える本：異端・伝統・公同の語彙は irenaeus-against-heresies と tertullian-treatises に合わせる。「どこでも、いつも、すべての人によって信じられてきたこと」（2 章）の訳は本の AGENTS.md に固定する。
+- 15 ページ（章の途中では切らない。第一の備忘録の終わりの 28 章と、要約の始まりの 29 章の境をまたがない）。本文の終わりは OCR の l. 3237（EXPLICIT は l. 3239）。底本に節の番号がないので split-units で切り、丸括弧の (1)〜(43) は入れない。28 章の後の写字生の注記は 29.0 とする。画像の番号＝印刷ページ＋19 は、IIIF も `page/nN_w1600.jpg` も同じ。底本テキスト（`research/julicher-1895.txt`）は、本を始めたときに最初のページ（1〜3 章）の全部を起こした。次のページからは、各ページのセッションが page-context を作る前に、そのページの章を画像から起こして足す（本の AGENTS.md の「底本の扱い」）。校注は巻末の pp. 53〜60 にあり、`pages.json` の `print` の二つ目の範囲（同じ版の別のスキャン `commonitoriumpro00vinc` の OCR）で読む。OCR の章の書き出しの行は本の `research/sources.md` にある。
