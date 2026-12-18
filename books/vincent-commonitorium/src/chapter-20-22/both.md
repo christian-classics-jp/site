@@ -4,10 +4,10 @@
 20:1 そうだとすれば、公同の信仰に立つ、まことの、生粋の人とは、次のような人です。神の真理を愛し、教会を愛し、キリストのからだを愛する人です。神への信心と公同の信仰の上に、何ものをも置かない人です。だれかある人の権威も、その人への愛も、才能も、雄弁も、哲学も、その上に置きません。そのすべてをさげすみ、信仰のうちにしっかりと立ち、揺らぐことなくとどまります。公同の教会が、古くから普遍的に守ってきたと分かったことだけを、自分も守り、信じるべきだと、心に定めます。しかし、後になって、だれか一人の人が、新しい、聞いたこともないことを、ひそかに持ち込んでいると気づくことがあります。すべての聖なる人々から離れて、あるいは、すべての聖なる人々に反してです。そのようなことは、信心ではなく、むしろ試みに属するのだと、この人は理解します。とりわけ、幸いな使徒パウロの言葉に教えられているからです。
 // Christi corpus はエペソ一・二三 の「この教会はキリストのからだであって」を踏まえる。教会の言い換え。hominis cuiuspiam は五つの名詞すべてに掛かる。
 20.2 Hoc est enim, quod in prima ad Corinthios scribit: oportet, inquit, et haereses esse, ut probati manifesti fiant in vobis; ac si diceret: ob hoc haereseon non statim divinitus eradicantur auctores, ut probati manifesti fiant, id est: ut unusquisque, quam tenax et fidelis et fixus catholicae fidei sit amator, appareat.
-20:2 というのも、使徒は、コリント人への第一の手紙で、こう書いているからです。『あなたがたの中で試された者が明らかにされるためには、異端もなければなるまい』と言います（第一コリント一一・一九）。これは、こう言っているのと同じです。「異端を起こした者たちが、すぐには神によって根こそぎにされないのは、『試された者が明らかにされるため』だ。すなわち、一人一人が、どれほど堅く、どれほど忠実に、どれほどしっかりと立って、公同の信仰を愛しているかが、現れるためだ」。
+20:2 というのも、使徒は、コリント人への第一の手紙で、こう書いているからです。『あなたがたの中で試された者が明らかにされるためには、異端もなければなるまい』と言います（第一コリント一一・一九）。これは、こう言っているのと同じです。「異端を起こした者たちが、すぐには神によって根こそぎにされないのは、『試された者が明らかにされるため』だ。すなわち、一人一人が、どれほど堅く、忠実に、しっかりと立って、公同の信仰を愛しているかが、現れるためだ」。
 // 口語訳は「たしかに、あなたがたの中でほんとうの者が明らかにされるためには、分派もなければなるまい」。haereses を「異端」、probati を「試された者」とした。
 20.3 Et revera, cum quaeque novitas ebullit, statim cernitur frumentorum gravitas et levitas palearum; tunc sine magno molimine excutitur ab area, quod nullo pondere intra aream tenebatur.
-20:3 そして実際、何か新しいものが湧き立つたびに、麦の重さと、もみがらの軽さが、すぐに見分けられます。そのとき、何の重みによっても打ち場の中に引きとめられていなかったものは、たいした力も要らずに、打ち場から振り落とされるのです。
+20:3 そして実際、何か新しいものが湧き立つたびに、麦の重さと、もみがらの軽さが、すぐに見分けられます。そのとき、打ち場の中に引きとめる重みを何も持たなかったものは、たいした力も要らずに、打ち場から振り落とされるのです。
 // マタイ三・一二 の「打ち場の麦をふるい分け」を踏まえる。口語訳の「から」は「もみがら」とした。
 20.4 Namque alii illico prorsus avolant, alii vero, tantummodo excussi, et perire metuunt et redire erubescunt, saucii, semineces ac semivivi, quippe qui tantam veneni hauserint quantitatem, quae nec occidat nec digeratur, nec mori cogat nec vivere sinat.
 20:4 というのも、ある者たちは、たちまち、すっかり飛び去ってしまうからです。しかし、ほかの者たちは、ただ振り落とされただけで、滅びることを恐れながら、戻ることも恥じています。傷つき、半ば死に、半ば生きています。飲んだ毒の量が、殺しもせず、こなれもしないほどだったからです。死に追いやりもせず、生きることも許さないほどです。
