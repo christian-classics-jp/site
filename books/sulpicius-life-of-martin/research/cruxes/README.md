@@ -11,9 +11,13 @@
   - A：ミュンヘン 3711 番（11 世紀）。F：ミュンヘン 6326 番（もとフライジング、10 世紀）。Q：クヴェードリンブルクの写本（Eckhard 1723 の校合による）。
   - v：流布本（Lazius の 1551 年の刊本を Giselinus が直した系統）。A・F・Q・v がもう一つの系統。
   - Halm が異読を漏れなく挙げるのは A・F・V だけ（p. 108 の末尾）。B・M・Q・v は、校注に出ないときにどう読むかは分からない。
-  - pr. m. は最初の書き手、m. 2 は二番目の手、corr. は訂正、in ras. は削った跡の上、s. l. は行の上、om. は「欠く」、add. は「加える」、dett. は劣った写本、codd. Gis.（Giselini libri）は Giselinus が使った写本。`]` の左は底本の読み。
-- Giselinus：V. Giselinus 編、Opera（Antwerpen 1574）。本文は pp. 179〜183（l. 6676〜6810）、この範囲への注は pp. 361〜363（l. 13797〜13886）。OCR がひどく崩れるので、画像（`cache/archive.org/bub_gb_fM8PAAAAQAAJ/page/nN_w1600.jpg`、N＝印刷ページ＋5）で読む。献呈の手紙を Praefatio、底本の 1 章を Prooemium とし、底本の 2 章を Cap. I と数える（章の番号のずれは、この初めの所だけで確かめた。後の章では本文の語で照らす）。注の「Laz.」は Lazius の 1551 年の刊本。
+  - pr. m. は最初の書き手、m. 2 は二番目の手、corr. は訂正、in ras. は削った跡の上、s. l. は行の上、om. は「欠く」、add. は「加える」、dett. は劣った写本、codd. Gis.（Giselini libri）は Giselinus が使った写本。`]` の左は底本の読み。solus ex notis は「知られた写本のうちこれだけが」。
+- Giselinus：V. Giselinus 編、Opera（Antwerpen 1574）。本文は pp. 179〜183（l. 6676〜6810）、この範囲への注は pp. 361〜363（l. 13797〜13886）。OCR がひどく崩れるので、画像（`cache/archive.org/bub_gb_fM8PAAAAQAAJ/page/nN_w1600.jpg`、N＝印刷ページ＋5）で読む。献呈の手紙を Praefatio、底本の 1 章を Prooemium とし、底本の 2 章を Cap. I と数える（底本の 2〜5 章が Cap. I〜IIII に当たることを確かめた。後の章では本文の語で照らす）。注の「Laz.」は Lazius の 1551 年の刊本。校注の v は、Giselinus と Lazius が食い違うとき、どちらの形か一定しない（2.2 の Constantino は Lazius、4.3 の militaturus は Giselinus）ので、Giselinus の本文と注で確かめる。2〜4 章の本文は pp. 183〜187（l. 6814〜6976）、注は pp. 363〜366（l. 13890〜14048）。
 - de Prato：H. de Prato 編、Opera I（Verona。この伝記を収める巻）。手に入らず、Halm の校注が引く形でだけ確かめた。
+- Fürtner：J. Fürtner、Textkritische Bemerkungen（1885。`cache/archive.org/textkritischebemerkungenzusulpi/…_djvu.txt`）。pp. 4〜6（l. 225〜300）に、A と F を校合し直して Halm の校注を正す一覧がある（底本のページと行で引く。『マルティヌス伝』の初めから）。A と F の読みは、Halm の校注だけでなくこの一覧も見る。
+- Delehaye：H. Delehaye、Saint Martin et Sulpice Sévère（Analecta Bollandiana 38、1920。`cache/archive.org/analectabollandianatom38/…_djvu.txt`）。写本の系統（pp. 8〜18、l. 1260〜1863）、年代（pp. 19〜33、l. 1864〜2690）、伝記の史実（pp. 86〜、l. 5790〜）を論じる。Babut の本（Saint Martin de Tours）は、ここに引かれる形でだけ確かめた。Halm が使わなかった写本に、ダブリンの『アーマーの書』（9 世紀初め。Gwynn 1913 が翻刻）などがある。この本の読みも Delehaye の引く形でだけ確かめた。
+- Reinkens：J. H. Reinkens、Martin von Tours（1866）。付録 I（pp. 245〜、l. 11250〜）が生年と没年の論。ひげ文字の OCR で、ひどく崩れる。
+- パウリヌス・ペトリコルディア：5 世紀の韻文『マルティヌス伝』（Petschenig 編、CSEL 16、1888。`cache/archive.org/poetaechristiani16paul/…_djvu.txt`）。1 巻（l. 1095〜）がこの伝記の 2 章からを追う。写本より古い読みの証人になるが、韻文への言い換えなので、語がそのまま残るとは限らない。
 - Pratje：H. Pratje、Quaestiones Sallustianae（1874）。サルスティウスとスルピキウスの似た箇所を並べた表がある。
 - NPNF：A. Roberts の英訳（`cache/ccel.org/npnf211.txt`）。Halm のほかに古い刊本も参照した訳で、v の読みに従うところがある。
 - ウルガタ：Clementine 版の電子テキスト（`cache/raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml`）。
