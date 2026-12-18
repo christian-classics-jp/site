@@ -91,15 +91,16 @@
 | haeresis / haeretici / haeretica pravitas | 異端／異端の者たち（『異端反駁』と同じ）／異端のよこしまさ |
 | schisma / schismatici | 分裂（『キプリアヌス小品集』と同じ）／分裂の者たち |
 | error / fraus・fraudulentia / perfidia | 誤り／欺き／不信仰（『マルティヌス伝』と同じ） |
-| maiores / patres / sancti patres | 先祖たち、先人たち（文脈で。聖句の中は口語訳）／父たち（教会の。「教父」と補わない。教皇や使徒も入りうる）／聖なる父たち |
+| maiores / patres / sancti patres | 先祖たち、先人たち（文脈で。聖句の中は口語訳。教会の信仰、戒め、定めを残した人々を言うとき〔4.6、5.2、5.5〕は「先人たち」）／父たち（教会の。「教父」と補わない。教皇や使徒も入りうる）／聖なる父たち |
 | sacerdos | 祭司。この書ではおもに監督を指す（会議に集う sacerdotes、Gallorum sacerdotes）。『マルティヌス伝』と同じく「祭司」とし、初めに出るところでメモに書く |
 | episcopus / antistes / presbyter / clericus / levita | 監督／監督／長老／聖職者／レビ人（執事のこと。メモに書く） |
 | papa / apostolica sedes | 教皇（この書ではローマの監督だけに付く。6 章のステファヌス、32 章のクシストゥスとケレスティヌス。当時の papa はほかの監督にも使われた呼び名なので、初めて出るところでメモに書く）／使徒座 |
 | magister / magisterium / doctor / tractator | 教師／教師の務め、教え（文脈で）／教師、教える者（magister と並ぶとき）／説き明かす者（28 章） |
 | magistri probabiles（3.4、29 章） | 認められた教師（「確からしい」ではない） |
-| confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者 |
+| confessor / martyr | 告白者（信仰を言い表して苦しみを受けた人）／殉教者。5.9 の confessorum principes は「告白者たちのかしら」 |
+| angeli / archangeli | 御使たち／御使のかしらたち（口語訳ユダ九） |
 | monasterium / remotior villula / saecularis militia | 修道の住まい（『マルティヌス伝』と同じ。紹介文では読者に通じやすい「修道院」を使う）（1.3 の habitaculum は「居所」）／人里離れた小さな村／世の務め（1.4。兵役か役人の勤めか決まらないので「軍務」としない。メモに書く） |
-| religio / pietas / impietas | 敬虔、信心（文脈で。1.4 の portus religionis は「信仰生活の港」）／敬虔／不敬虔 |
+| religio / pietas / impietas | 敬虔、信心（文脈で。fides の「信仰」と分ける。1.4 の portus religionis は「信仰生活の港」）／敬虔／不敬虔 |
 | commonitorium | 備忘録（書名も本文も） |
 | recapitulatio / recapitulare | 要約／要約する（『異端反駁』の「まとめ直す」は救いについての語なので使わない） |
 | temeritas / audacia / praesumptio / curiositas | 向こう見ず／大胆さ、厚かましさ／思い上がり／詮索 |
@@ -126,13 +127,15 @@
 
 - 長い複文は、主文の動詞を先に見つけ、従属節を「〜ので」「〜とき」「〜ために」でつなぐか、切れ目で分ける。分けたときは、理由なら「〜からです」、目的なら「〜ためです」で主文とのつながりを残す。目的の「ため」は、分詞でなく ut 節の主動詞に付ける（1.4 の placantes … vitare possimus は「避けられるようになるため」）。関係節の videant、cognoverit など、認める側の動詞は「見える」「分かる」と出し、関係節を理由の文に変えない（1.7、3.4）。
 - omnes は、基準の文（2.4）では「すべての人」。祭司や教師など、限った人々を受けるとき（2.5、3.4、28〜29 章）は「その全員」「すべての祭司と教師」とし、だれの全員かを示す。
-- enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」。
+- enim、nam、namque、etenim は「というのも、」「〜からです」で受けて因果を残す。修辞疑問の前の nam（5.5）も落とさない。例を挙げる nam は「たとえば」でもよい。igitur、ergo、itaque は「そこで」「それで」。話に戻る igitur は「さて」。
 - scilicet、videlicet、id est の言い換えは「すなわち」「つまり」で受け、落とさない。このことばの説明で論が進む（8 章、10 章、22 章、24 章）。
 - quasi、velut、quidam（quaedam … tentatio、quasi generali）の和らげは、「いわば」「〜のような」で出す。比喩が重なるときは一度でよい。
 - fere は軽い「およそ」「ほとんど」で残す。2.5 の omnia fere は「およそすべて」とし、基準の根拠を崩すように強く訳さない。
 - 「〜でないか、あるいは少なくとも」（vel certe、aut certe）は断りを落とさない。2.5 の omnium vel certe paene omnium「すべての、あるいは少なくともほとんどすべての」は、基準の中身に関わる。
 - eo quod、quod＋接続法で異端の者たちの言い分を伝えるところは、「〜というのです」「〜と言います」で受け、著者の主張と分ける（12 章）。
-- 「A でなく B」（non … sed）の対句は、両側の形をそろえる。non solum … sed etiam は「〜だけでなく、〜も」。
+- 「A でなく B」（non … sed）の対句は、両側の形をそろえる。non solum … sed etiam は「〜だけでなく、〜も」。tantum や solum のない non iam … sed（4.2）は「もう〜ではなく」。neque enim …, sed（5.8）の sed は「むしろ」で出す。
+- 同格の属格（5.8 の sacerdotum, … veritatis heredum）は「A、すなわち B の C」とつながず、「この A は B です」と別の文にする。
+- adeo ut、tam … ut の程度は「〜ほど」で出し、別の出来事のように切り離さない（4.2、5.5）。
 - 聖句のすぐ後でその語を一つずつ取り上げて説くところ（10 章、21 章、22 章、24 章、25 章、28 章）は、聖句と地の文で同じ訳語を使う。口語訳の文言ではその語が出ないときは、聖句のほうを原文に寄せて言い換え、`// ` メモに口語訳の文言を書く。
 
 ## 聖書の引用
