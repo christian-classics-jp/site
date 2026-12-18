@@ -25,7 +25,7 @@
 // 「彼が触れると」は contactu eius で、「それ（油）が触れると」とも取れる。
 
 17.1 Eodem tempore Taetradii cuiusdam proconsularis uiri seruus daemonio correptus dolendo exitu cruciabatur. rogatus ergo Martinus, ut ei manum inponeret, deduci eum ad se iubet: sed nequam spiritus nullo proferri modo de cellula, in qua erat, potuit: ita in aduenientes rabidis dentibus saeuiebat.
-17:1 同じころ、地方総督を務めたことのある人タエトラディウスの奴隷が、悪霊に取りつかれ、痛ましい有様で苦しんでいました。そこでマルティヌスは、手を置いてほしいと頼まれ、その者を自分のところへ連れて来るように命じました。しかし悪い霊を、それがいた小部屋から引き出すことは、どうしてもできませんでした。それほど激しく、霊は近づく人々に狂った歯で襲いかかったのです。
+17:1 同じころ、タエトラディウスという、地方総督を務めたことのある人がいました。その奴隷が悪霊に取りつかれ、痛ましい有様で苦しんでいました。そこでマルティヌスは、手を置いてほしいと頼まれ、その者を自分のところへ連れて来るように命じました。しかし悪い霊を、それがいた小部屋から引き出すことは、どうしてもできませんでした。それほど激しく、霊は近づく人々に狂った歯で襲いかかったのです。
 // 「地方総督を務めたことのある」は proconsularis uir。
 17.2 tum Taetradius ad genua beati uiri aduoluitur, orans ut ad domum, in qua daemoniacus habebatur, ipse descenderet. tum uero Martinus negare se profani et gentilis domum adire posse:
 17:2 するとタエトラディウスは、幸いな人の膝元に身を投げ出しました。そして、悪霊に取りつかれた人のいる家へ、みずから下って来てほしいと願いました。そのときマルティヌスは、不敬な異教徒の家に行くことはできないと言って断りました。
@@ -44,7 +44,7 @@
 17:7 そのとき、その人は、赤く焼けた鉄をのどに受けたかのように、歯を大きく引き離し、幸いな人の指に触れるのを避けました。悪霊は、罰と責め苦によって、取りついた体から逃げ出すように強いられました。しかし、口から出て行くことは許されませんでした。そこで、汚らわしい跡を残しながら、下痢とともに押し出されました。
 
 18.1 Interea cum de motu adque impetu barbarorum subita ciuitatem fama turbasset, daemoniacum ad se exhiberi iubet: imperat ut, an uerus esset hic nuntius, fateretur.
-18:1 そのあいだに、蛮族が動きだし、襲って来るといううわさが突然広まり、町を騒がせました。そこでマルティヌスは、悪霊に取りつかれた人を、自分のところへ連れて来るように命じました。そして、この知らせが本当かどうか白状せよと命じました。
+18:1 そのあいだに、蛮族が動きだし、襲って来るといううわさが突然広まり、町を騒がせました。そこでマルティヌスは、悪霊に取りつかれたある人を、自分のところへ連れて来るように命じました。そして、この知らせが本当かどうか白状せよと命じました。
 // 原文は、命じる人の名を出さない。
 18.2 tum confessus est decem daemonas secum fuisse, qui rumorem hunc per populum dispersissent, ut hoc saltim metu ex illo Martinus oppido fugaretur: barbaros nihil minus quam de irruptione cogitare. ita cum haec inmundus spiritus in media ecclesia fateretur, metu et turbatione praesenti ciuitas liberata est.
 18:2 すると悪霊は白状しました。「十の悪霊がわたしとともにいて、このうわさを民のあいだに広めた。せめてこの恐れによって、おまえをこの町から追い払うためだ。蛮族は、襲うことなど少しも考えていない」。こうして、汚れた霊が教会堂のただ中でこれを白状すると、町は目の前の恐れと混乱から解き放たれました。
