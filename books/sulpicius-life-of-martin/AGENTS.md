@@ -99,13 +99,15 @@
 | libellus | 小さな書（0 章） |
 | edere | 渡す（0.2 の、一人の相手に）／世に出す（0.6） |
 | materies・materia | 題材（0.1、0.6） |
+| quaerere / officium / cura | 求める（1.1、1.4）／務め（1.4）／苦心（1.2 の、書き手たちの。「務め」「努め」としない） |
 | conpertum | 確かめて知ったこと（1.8、1.9） |
 | excellentia / fastidium | すぐれたこと／飽きること（1.8。19.5 で同じ語が出るので揃える） |
 | aemulatio・aemulus / imitari | 競ってならおうとする思い・競ってならう者／見ならう（1.2〜1.6） |
 
 ## 文型の訳し方
 
-- nam、enim、quia は「というのも、」「〜からです」で受けて、前の文との因果を残す（『アントニオス伝』の γάρ の決まりと同じ）。tum uero は「そのとき」、itaque・igitur・ergo は「そこで」「こうして」で受け、nam と取り違えない。
+- nam、enim、quia は「というのも、」「〜からです」で受けて、前の文との因果を残す（『アントニオス伝』の γάρ の決まりと同じ）。tum uero は「そのとき」、itaque・igitur・ergo は「そこで」「こうして」で受け、nam と取り違えない。話を始める合図の igitur（1.7、2.1）は「それでは」「さて」でよい。quia の節を別の文に切り出すときも、「〜のです」だけで済ませない（0.5）。
+- 最上級は「とても」「このうえなく」「力のかぎり」などで訳に出す（0.1 の infirmissimus、1.3 の acerrime、1.6 の sanctissimus）。推量の arbitror、forsitan、fortasse は原文の強さのままにし、「きっと」などを足さない（0.1、0.3）。
 - 「どうして疑えるでしょうか」の形（4.7、23.11 の unde quis dubitet）は修辞疑問のまま訳す。
 - uideres（12.3）、putares（13.8）、cerneres（14.2）のような二人称は、読み手への語りかけなので「〜のが見えたことでしょう」とし、「あなた」を立てない。
 - 著者は奇跡の話どうしを「同じころ」（eodem tempore、per idem tempus、sub idem fere tempus）でつなぐ。年代をはっきりさせない言い方なので、「その年」などと強めない。
